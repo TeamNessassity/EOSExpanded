@@ -3,260 +3,260 @@
 ####################################
 # System Initializers
 ####################################
-elven_system_imperial_initializer_NAME:0 "Elven Origins"
-elven_system_imperial_initializer_DESC:0 "§LYour people reside on an Avari world, the original home of the Eldar.§!\n\n$system_initializer_DESC$"
-elven_system_gaul_initializer_NAME:0 "Dwarf Binary"
-elven_system_gaul_initializer_DESC:0 "§LA binary system consisting of an F class star paired with a brown dwarf.§!\n\n$system_initializer_DESC$"
+elven_system_imperial_initializer_NAME:0 "精灵起源"
+elven_system_imperial_initializer_DESC:0 "§L你的人民居住在一颗阿瓦瑞世界上，那是埃尔达最初的家园。§!\n\n$system_initializer_DESC$"
+elven_system_gaul_initializer_NAME:0 "矮双星"
+elven_system_gaul_initializer_DESC:0 "§L由一颗F型恒星与一颗褐矮星组成的双星系统。§!\n\n$system_initializer_DESC$"
 
 ####################################
 # Origins 
 ####################################
 
-origin_elven_foundations:0 "Elven Foundations"
-origin_elven_foundations_desc:0 "Your people came of age on a world populated with the many wonders of an ancient Eldar empire."
-origin_tooltip_elven_foundations_effects:3 "- Custom Star Cluster\n- $HOME_SYSTEM$$TABBED_NEW_LINE$- Located inside a ['concept_eos_planetary_nebula']$TABBED_NEW_LINE$- Contains an ['concept_eos_hazard_pulsar']\n- $HOMEWORLD$$TABBED_NEW_LINE$- Has a ['concept_eos_ruined_orbital_ring']$TABBED_NEW_LINE$- $PLANETARY_FEATURES$$TABBED_NEW_LINE$$t$- ['concept_elven_planetary_tir_aranad']$TABBED_NEW_LINE$$t$- ['concept_elven_planetary_frensca_tol_blocker']"
+origin_elven_foundations:0 "精灵根基"
+origin_elven_foundations_desc:0 "你的人民在一个遍布古老埃尔达帝国诸多奇观的世界上成长起来。"
+origin_tooltip_elven_foundations_effects:3 "- 自定义星团\n- $HOME_SYSTEM$$TABBED_NEW_LINE$- 位于一片['concept_eos_planetary_nebula']内$TABBED_NEW_LINE$- 包含一个['concept_eos_hazard_pulsar']\n- $HOMEWORLD$$TABBED_NEW_LINE$- 拥有一座['concept_eos_ruined_orbital_ring']$TABBED_NEW_LINE$- $PLANETARY_FEATURES$$TABBED_NEW_LINE$$t$- ['concept_elven_planetary_tir_aranad']$TABBED_NEW_LINE$$t$- ['concept_elven_planetary_frensca_tol_blocker']"
 
-origin_elven_arcadian_symbiosis:0 "Arcadian Symbiosis"
-origin_elven_arcadian_symbiosis_desc:0 "Your civilization arose as a grouping of sparsely populated natural habitats coexisting with sentient plantlife."
-origin_tooltip_elven_arcadian_symbiosis_effects: "- Custom Star Cluster\n- $HOME_SYSTEM$$TABBED_NEW_LINE$- Located inside a ['concept_eos_planetary_nebula']\n- $HOMEWORLD$$TABBED_NEW_LINE$- ['concept_eos_pc_continental']$TABBED_NEW_LINE$- $PLANETARY_MODIFIERS$ ['concept_elven_natural_beauty_mod']$TABBED_NEW_LINE$- $PLANETARY_FEATURES$$TABBED_NEW_LINE$$t$- ['concept_elven_planetary_glowing_forests']$TABBED_NEW_LINE$$t$- ['concept_drow_planetary_glowing_oceans']$TABBED_NEW_LINE$$t$- ['concept_elven_healing_spring']\n- ['concept_guaranteed_colonies']: §RNot of your preferable type!§!\n- §Y8§! £pop£ Pops are ['concept_eos_treants']\n- ['concept_concept_phytovitalization_mod'] modifier on planets inhabited by ['concept_eos_treants']"
+origin_elven_arcadian_symbiosis:0 "田园共生"
+origin_elven_arcadian_symbiosis_desc:0 "你的文明起源于与智慧植物共存的、人烟稀疏的天然聚居地。"
+origin_tooltip_elven_arcadian_symbiosis_effects: "- 自定义星团\n- $HOME_SYSTEM$$TABBED_NEW_LINE$- 位于一片['concept_eos_planetary_nebula']内\n- $HOMEWORLD$$TABBED_NEW_LINE$- ['concept_eos_pc_continental']$TABBED_NEW_LINE$- $PLANETARY_MODIFIERS$ ['concept_elven_natural_beauty_mod']$TABBED_NEW_LINE$- $PLANETARY_FEATURES$$TABBED_NEW_LINE$$t$- ['concept_elven_planetary_glowing_forests']$TABBED_NEW_LINE$$t$- ['concept_drow_planetary_glowing_oceans']$TABBED_NEW_LINE$$t$- ['concept_elven_healing_spring']\n- ['concept_guaranteed_colonies']：§R并非你偏好的类型！§!\n- §Y8§!个£pop£人口为['concept_eos_treants']\n- ['concept_eos_treants']居住的行星获得['concept_concept_phytovitalization_mod']修正"
 
 ####################################
 # MEGASTRUCTURES
 ####################################
 
-elven_avari_ring_MEGASTRUCTURE_DETAILS:1 "An artificial ring that can alter the climate conditions on a planet to conform to the whatever desired."
-elven_avari_ring_CONSTRUCTION_INFO_DELAYED:2 "§YAvari Rings§! create psionic fields that alter climates of a world to conform to the needs of any sentient beings presently living there."
-elven_avari_ring:0 "Avari Ring"
-elven_avari_ring_DESC:0 "An artificial orbital ring that both alters the climate based on whomever resides as well as providing easy transport to orbit."
+elven_avari_ring_MEGASTRUCTURE_DETAILS:1 "一种人造环带，可按任何需求改变行星的气候条件。"
+elven_avari_ring_CONSTRUCTION_INFO_DELAYED:2 "§Y阿瓦里星环§!产生灵能场，改变世界的气候以适应当前居住其上的任何智慧生物的需求。"
+elven_avari_ring:0 "阿瓦里星环"
+elven_avari_ring_DESC:0 "一种人造轨道环，既能按居住者改变气候，又能提供便捷的轨道交通。"
 
-elven_avari_shield_MEGASTRUCTURE_DETAILS:1 "A defensive structure that protects against bombardment and calms the populace."
-elven_avari_shield_CONSTRUCTION_INFO_DELAYED:2 "§YAvari Shields§! encompass the entire planet. Both protecting against attacks as well as calming the populace on the surface."
-elven_avari_shield:0 "Avari Shield"
-elven_avari_shield_DESC:0 "A planet encompassing shield that protects from attacks and calms the populace on the surface."
+elven_avari_shield_MEGASTRUCTURE_DETAILS:1 "一种防御结构，可抵御轨道轰炸并安抚民众。"
+elven_avari_shield_CONSTRUCTION_INFO_DELAYED:2 "§Y阿瓦里护盾§!包覆整颗行星，既能抵御攻击，又能安抚地表民众。"
+elven_avari_shield:0 "阿瓦里护盾"
+elven_avari_shield_DESC:0 "包覆整颗行星的护盾，可抵御攻击并安抚地表民众。"
 
 ## AINATELE AKA SANCTUARY! ##
-pc_elven_sanctuary:0 "Ainatele"
-pc_elven_sanctuary_adj:0 "artificial"
-pc_elven_sanctuary_desc:0 "A mammoth artificial structure designed to accomodate most known forms of life."
-mod_pc_elven_sanctuary_habitability:0 "Ainatele Habitability"
-trait_pc_elven_sanctuary_preference:0 "Ainatele Preference"
-trait_pc_elven_sanctuary_preference_desc:0 "§LClimate preference is determined at the genetic level, by Creation or skillful manipulation.§!"
+pc_elven_sanctuary:0 "艾纳塔尔"
+pc_elven_sanctuary_adj:0 "人造"
+pc_elven_sanctuary_desc:0 "一座为容纳绝大多数已知生命形式而设计的庞大人造结构。"
+mod_pc_elven_sanctuary_habitability:0 "艾纳塔尔宜居度"
+trait_pc_elven_sanctuary_preference:0 "艾纳塔尔偏好"
+trait_pc_elven_sanctuary_preference_desc:0 "§L气候偏好在基因层面决定，源于造物或高超的改造。§!"
 
 ####################################
 # Traits
 ####################################
 
-trait_elven_true:0 "Elven"
-trait_elven_true_desc:0 "§LThis civilization descends from the mysterious Eldar and as such have enormous lifespans.§!\n"
-trait_elven_savage:0 "Elven Savage"
-trait_elven_savage_desc:0 "§LAn offshoot of the mysterious Eldar that seems to have embraced savagery.§!\n"
+trait_elven_true:0 "精灵"
+trait_elven_true_desc:0 "§L该文明是神秘埃尔达的后裔，因而拥有极长的寿命。§!\n"
+trait_elven_savage:0 "精灵蛮族"
+trait_elven_savage_desc:0 "§L神秘埃尔达的一支分支，似乎已投身于野蛮。§!\n"
 
 # Immortality Traits
-trait_elven_lunari_immortality:0 "Moonlit"
-trait_elven_lunari_immortality_desc:0 "Bathed in the frigid light of the Silver Moon, the blessed nourish their impossible existence."
-trait_elven_ayleid_immortality:0 "Ascendant"
-trait_elven_ayleid_immortality_desc:0 "The divine spark of everlasting life is only the first of many birthrights that must be reclaimed."
-trait_elven_sidh_immortality:0 "Everbloom"
-trait_elven_sidh_immortality_desc:0 "For as long as the balance of nature is preserved, the caretakers shall partake of its bounty."
+trait_elven_lunari_immortality:0 "月光"
+trait_elven_lunari_immortality_desc:0 "沐浴在银月的寒光中，蒙福者滋养着他们不可能的存在。"
+trait_elven_ayleid_immortality:0 "飞升者"
+trait_elven_ayleid_immortality_desc:0 "永生不灭的神性火花，只是众多必须夺回的与生俱来之权中的第一个。"
+trait_elven_sidh_immortality:0 "常绽"
+trait_elven_sidh_immortality_desc:0 "只要自然的平衡得以维持，守护者就能分享它的馈赠。"
 
-trait_elven_true_portrait_override_tt: "Requires elven species"
+trait_elven_true_portrait_override_tt: "需要精灵物种"
 
 ####################################
 # OPINION MODIFIERS
 ####################################
 
- elven_triggered_opinion_elf_and_elf:0 "Eldar Affinity"
- elven_triggered_opinion_elf_and_drow:0 "Eldar Affinity"
- elven_triggered_opinion_drow_and_elf:0 "Eldar Affinity"
+ elven_triggered_opinion_elf_and_elf:0 "埃尔达亲和"
+ elven_triggered_opinion_elf_and_drow:0 "埃尔达亲和"
+ elven_triggered_opinion_drow_and_elf:0 "埃尔达亲和"
 
 ####################################
 # CIVICS
 ####################################
 
-civic_elven_arcane_minded:0 "Arcane Societies"
-civic_elven_arcane_minded_desc:0 "Studying the metaphysical is a national pastime. The vagaries of the arcane are commonly discussed at all levels of society. This rich environment of ideas spurs the imagination of researchers."
-civic_tooltip_arcane_minded_effects:0 "§Y20%§! of £unity£ income is converted to £physics£ £society£ £engineering£ at §Y50%§! efficiency\nSlightly increased chance of discovering an §Yarchaeological site§!"
+civic_elven_arcane_minded:0 "奥秘社团"
+civic_elven_arcane_minded_desc:0 "研究形而上学是全民消遣。社会各阶层都常常谈论奥秘的玄妙莫测。这种思想丰沃的环境激发着研究者的想象力。"
+civic_tooltip_arcane_minded_effects:0 "§Y20%§!的£unity£收入以§Y50%§!的效率转化为£physics£ £society£ £engineering£\n发现§Y考古遗址§!的几率略微提高"
 #civic_tooltip_arcane_minded_effects:0 "$mod_category_psionics_research_speed_mult$: §G+15%§!\n$MOD_SHIP_ANOMALY_GENERATION_CHANCE$: §G+15%§!\nSlightly increased chance of discovering an §Yarchaeological site§!\n"
 
-civic_elven_craft:0 "Elegant Artistry"
-civic_elven_craft_desc:0 "Perfection and beauty in all endeavors is the goal. From architecture to spacecraft all things must be as beautiful as they are functional."
-civic_elven_tooltip_craft_effects:0 "Citizen Pop Happiness: §G+10%§!\nHull Strength: §G+5%§!\nFortification Defensive Bonus: §G+10%§!"
+civic_elven_craft:0 "优雅艺术"
+civic_elven_craft_desc:0 "凡事追求完美与美感。从建筑到航天器，万物的美观须与实用并重。"
+civic_elven_tooltip_craft_effects:0 "公民人口快乐度：§G+10%§!\n船体值：§G+5%§!\n要塞防御加成：§G+10%§!"
 
 # New restriction text not in vanilla
-civic_elven_tooltip_not_materialistic:0 "Is not §YMaterialistic§!"
+civic_elven_tooltip_not_materialistic:0 "非§Y唯物主义§!"
 
-agenda_elven_isolationism:0 "Focus Inward"
+agenda_elven_isolationism:0 "专注内政"
 
 ########################
 ###      COUNCIL      ##
 ########################
 
-elven_councilor_arcane_minded:0 "Archmagister"
-elven_councilor_arcane_minded_desc:0 "The Archmagister is resposible for the research of everything that is arcane and bridging the differences between scientific and religious circles."
+elven_councilor_arcane_minded:0 "大法师"
+elven_councilor_arcane_minded_desc:0 "大法师负责研究一切奥秘，并弥合科学界与宗教界之间的分歧。"
 
 ####################################
 # Policies 
 ####################################
 
-policy_elven_gender_policy:0 "Gender Policy"
-policy_elven_gender_policy_desc:0 "These policies affect which genders are allowed for certain leadership positions.\n\n§RNote: policy changes have no affect on current leaders or heirs!§!\n"
+policy_elven_gender_policy:0 "性别政策"
+policy_elven_gender_policy_desc:0 "这些政策决定某些领导职位允许哪些性别担任。\n\n§R注意：政策变更对现任领袖和继承人无效！§!\n"
 
-elven_gender_default:0 "Equality"
+elven_gender_default:0 "平等"
 elven_gender_default_name:0 "$elven_gender_default$"
-elven_gender_default_desc:0 "Males and females can both fulfill the same leadership positions. Which makes things terribly boring. And unfashionable."
+elven_gender_default_desc:0 "男性和女性可以担任同样的领导职位。这让一切变得无聊透顶。而且很不时髦。"
 
-elven_gender_matriarchy_full:0 "Absolute Matriarchy"
+elven_gender_matriarchy_full:0 "绝对母权制"
 elven_gender_matriarchy_full_name:0 "$elven_gender_matriarchy_full$"
-elven_gender_matriarchy_full_desc:0 "This policy pretends that males do not exist and tries to hide them from outsiders for fear that their limited fashion sense may be discovered."
+elven_gender_matriarchy_full_desc:0 "该政策假装男性不存在，并设法把他们藏起来不让外人看到，生怕他们有限的时尚品味被人发现。"
 #"Males are prone to emotionality and clouded judgement. It therefore follows that only females should be leaders at all levels of society."
 
-elven_gender_matriarchy_governor:0 "Matrilinear Leadership"
+elven_gender_matriarchy_governor:0 "母系领导"
 elven_gender_matriarchy_governor_name: "$elven_gender_matriarchy_governor$"
-elven_gender_matriarchy_governor_desc:0 "Men look good in a suit. But not so much in a gown. Hence, women fulfill all leadership positions where gowns are absolutely required."
+elven_gender_matriarchy_governor_desc:0 "男人穿西装很好看，穿礼服就不怎么样了。因此，凡是必须穿礼服的领导职位一律由女性担任。"
 #"Females are more suited for ruling and top tier management. All rulers and governors are female."
 
-elven_gender_patriarchy_military:0 "Chivalry"
+elven_gender_patriarchy_military:0 "骑士精神"
 elven_gender_patriarchy_military_name:0 "$elven_gender_patriarchy_military$"
-elven_gender_patriarchy_military_desc:0 "Everyone knows males look better when involved in hurting things. Therefore males fill all military leadership roles."
+elven_gender_patriarchy_military_desc:0 "众所周知，男性在打打杀杀时更好看。因此所有军事领导职位都由男性担任。"
 #"It is the sacred duty of males to defend the weak and defensless. As such, only males are involved in combat oriented positions."
 
-elven_gender_patriarchy_full:0 "Absolute Patriarchy"
+elven_gender_patriarchy_full:0 "绝对父权制"
 elven_gender_patriarchy_full_name:0 "$elven_gender_patriarchy_full$"
-elven_gender_patriarchy_full_desc:0 "Why should females have to bother with boring leadership positions? Males should fulfill those roles so females have more time to manage new fashion.... and plot murders."
+elven_gender_patriarchy_full_desc:0 "女性何必为无聊的领导职位操心？让男性去担任这些角色，女性才有更多时间打理新时装……以及策划谋杀。"
 
 ####################################
 # Diplomacy
 ####################################
 
-personality_ayleid_personality:0 "Ayleid Imperialists"
-personality_ayleid_personality_desc:0 "Ayleid Imperialists believe they are the rightful rulers of all Elven-kind. They are expansionist but have little interest in other races unless they are perceived as a threat."
+personality_ayleid_personality:0 "伊列德帝国派"
+personality_ayleid_personality_desc:0 "伊列德帝国派相信自己是全体精灵理所当然的统治者。他们热衷扩张，但对其他种族兴趣缺缺，除非对方被视为威胁。"
 
-personality_sidh_personality:0 "Edhel Peacemakers"
-personality_sidh_personality_desc:0 "Edhel Peacemakers seek to create harmony and understanding wherever possible. Either directly or by migrating to other civilizations to promote peace."
+personality_sidh_personality:0 "埃德希尔和平使者"
+personality_sidh_personality_desc:0 "埃德希尔和平使者力求在一切可能之处缔造和谐与理解，或直接出面，或迁居到其他文明中传播和平。"
 
-personality_gaul_personality:0 "Vigilant Artisans"
-personality_gaul_personality_desc:0 "Vigilant Artisans tend to keep to their own affairs and prefer to be isolated from greater concerns. If threatened by some external force however, they rapidly band together in a unified common purpose: that of destroying the threat."
+personality_gaul_personality:0 "警醒工匠"
+personality_gaul_personality_desc:0 "警醒工匠多半只管自家事，宁愿远离更大的纷扰。然而一旦受到外部势力威胁，他们会迅速团结一致，目标只有一个：消灭威胁。"
 
-gov_elven_druid_circle:0 "Druid Circle"
-gov_elven_druid_circle_desc:0 "This government is a spiritualistic form of oligarchy, where the circle of wise druids controls the state. No division exists between the state and the circle."
+gov_elven_druid_circle:0 "德鲁伊环"
+gov_elven_druid_circle_desc:0 "该政体是一种唯灵主义的寡头制，由贤明德鲁伊组成的圆环掌控国家。国家与圆环之间并无分别。"
 
 ####################################
 # Nations 
 ####################################
 
-EMPIRE_DESIGN_elven_civ1:0 "Serene Kingdom of Senalata"
-EMPIRE_DESIGN_elven_civ1_desc:0 "Xeno historians grudgingly admit the Ayleids appear to have always existed on their world. The prevailing hypothesis, whether encouraged by Ayleids or not, is that they were part of a massive interstellar empire at some distant point in pre-history. What it was called or how far it extended have long since been lost.\n\nRegardless of origins, they now seek to have a more active role outside their system. Their calm and disinterested demeanor is best not underestimated however as they have been known to be quite lethal when provoked to violence.§!\n"
+EMPIRE_DESIGN_elven_civ1:0 "塞纳拉塔静谧王国"
+EMPIRE_DESIGN_elven_civ1_desc:0 "异星史学家不情愿地承认，伊列德似乎一直就存在于他们的世界上。无论伊列德人是否推波助澜，主流假说认为，在史前某个遥远的年代，他们曾是一个庞大星际帝国的一部分。它叫什么、疆域多广，早已无从知晓。\n\n不管起源如何，他们如今希望在母星系之外扮演更积极的角色。不过最好别小看他们平静超然的举止，据知他们被激怒动武时相当致命。§!\n"
 EMPIRE_DESIGN_elven_civ1_both_dlc_desc:0 "$EMPIRE_DESIGN_elven_civ1_desc$"
 EMPIRE_DESIGN_elven_civ1_utopia_astral_planes_desc:0 "$EMPIRE_DESIGN_elven_civ1_desc$"
 EMPIRE_DESIGN_elven_civ1_galactic_paragons_dlc_desc:0 "$EMPIRE_DESIGN_elven_civ1_desc$"
 
-ELVEN_civ1_empire_adjective: "Ayleian"
-ELVEN_civ1_species_name: "Ayleid"
-ELVEN_civ1_species_plural: "Ayleids"
-ELVEN_civ1_species_adjective: "Ayleian"
-ELVEN_civ1_ruler_title: "Grand King"
-ELVEN_civ1_ruler_title_female: "Grand Queen"
-ELVEN_civ1_heir_title: "Prince"
-ELVEN_civ1_heir_title_female: "Princess"
-ELVEN_civ1_ruler_name: "Elenya Alloria"
-ELVEN_civ1_homeworld_name: "Senalata"
-ELVEN_civ1_home_system_name: "Anoralas"
+ELVEN_civ1_empire_adjective: "伊列德"
+ELVEN_civ1_species_name: "伊列德"
+ELVEN_civ1_species_plural: "伊列德人"
+ELVEN_civ1_species_adjective: "伊列德"
+ELVEN_civ1_ruler_title: "大君"
+ELVEN_civ1_ruler_title_female: "女大君"
+ELVEN_civ1_heir_title: "王子"
+ELVEN_civ1_heir_title_female: "公主"
+ELVEN_civ1_ruler_name: "艾莲娅·阿洛里亚"
+ELVEN_civ1_homeworld_name: "塞纳拉塔"
+ELVEN_civ1_home_system_name: "阿诺拉拉斯"
 
-EMPIRE_DESIGN_elven_civ2:0 "Aenarí Circle"
-EMPIRE_DESIGN_elven_civ2_desc:0 "The ancient Aenarí were comprised of distinct tribes often fighting for territory or resources. One of those resources being the strong but slow Treants. Very powerful but incredibly subservient, they were and still are used mostly as laborers.\n\nLife went on as usual until a major threat appeared. The specifics have been lost to time but it was an extinction level threat. The tribes united and were victorious.\n\nSince that time the Aenarí have gradually expanded along with their dutiful servants to claim their entire world. They kept their tribal nature but have forgone the petty infighting of their ancestors.\n\nRecent technological advancements have allowed the Aenarí the ability to consider life beyond their homeworld. While generally friendly, it should be noted they have not lost their tendency to unite as one against threats.§!\n"
+EMPIRE_DESIGN_elven_civ2:0 "埃娜里氏环"
+EMPIRE_DESIGN_elven_civ2_desc:0 "古代埃娜里由彼此分立、常为领地或资源相争的部落组成。其中一种资源便是强壮而迟缓的树人。它们力大无穷却极为顺从，过去和现在主要都被用作劳力。\n\n生活一如往常，直到一个重大威胁出现。具体细节已湮没于时间，但那是灭绝级别的威胁。各部落团结起来，赢得了胜利。\n\n从那时起，埃娜里人与他们忠实的仆从一道逐步扩张，占据了整个世界。他们保留了部落本性，但抛弃了先祖的琐碎内斗。\n\n近来的技术进步使埃娜里人能够考虑母星以外的生活。虽然总体友善，需要注意的是，他们并未丢掉一致对外的习性。§!\n"
 EMPIRE_DESIGN_elven_civ2_both_dlc_desc:0 "$EMPIRE_DESIGN_elven_civ2_desc$"
 EMPIRE_DESIGN_elven_civ2_no_astral_planes_desc:0 "$EMPIRE_DESIGN_elven_civ2_desc$"
 EMPIRE_DESIGN_elven_civ2_no_first_contact_desc:0 "$EMPIRE_DESIGN_elven_civ2_desc$"
 
-ELVEN_civ2_empire_adjective: "Aenarí"
-ELVEN_civ2_species_name: "Aenari"
-ELVEN_civ2_species_plural: "Aenarii"
-ELVEN_civ2_species_adjective: "Aenarí"
-ELVEN_civ2_ruler_title: "Elder Druid"
-ELVEN_civ2_ruler_title_female: "Elder Druid"
-ELVEN_civ2_ruler_name: "Landa Adecanem"
-ELVEN_civ2_homeworld_name: "Cellica"
-ELVEN_civ2_home_system_name: "Adarenon"
+ELVEN_civ2_empire_adjective: "埃娜里"
+ELVEN_civ2_species_name: "埃娜里"
+ELVEN_civ2_species_plural: "埃娜里"
+ELVEN_civ2_species_adjective: "埃娜里"
+ELVEN_civ2_ruler_title: "德鲁伊长老"
+ELVEN_civ2_ruler_title_female: "德鲁伊长老"
+ELVEN_civ2_ruler_name: "兰达·阿德卡内姆"
+ELVEN_civ2_homeworld_name: "瑟利卡"
+ELVEN_civ2_home_system_name: "阿达雷农"
 
 ### TITLES
-RT_DRUID:0 "Druid"
+RT_DRUID:0 "德鲁伊"
 
 #############
 ### STARS ###
 #############
 
-pc_elven_prismatic_star:0 "Prismatic Star"
-pc_elven_prismatic_star_desc:0 "A rare star that cannot be classified. It emits light on different wavelengths that seem to change by some mechanism that has eluded the most brilliant scientists from many civilizations. Regular mass ejections, curiously benign to most life forms, create spectacular displays of color. Most lifeforms display a measurable positive effect for reasons that so far remain a mystery."
+pc_elven_prismatic_star:0 "绚丽恒星"
+pc_elven_prismatic_star_desc:0 "一种无法归类的罕见恒星。它发出不同波长的光，波长似乎受某种机制调控而变化，诸多文明最杰出的科学家都未能参透。频繁的物质抛射对大多数生命形式出奇地无害，造就了绚烂的色彩奇观。多数生命都表现出可测量的正面效应，原因至今成谜。"
 
 #################
 ### BUILDINGS ###
 #################
 
-elven_building_army_primitive:0 "Barad Elenath"
-elven_building_army_primitive_desc:0 "An ancient, mystical order of protectors that defend the world from all external threats."
+elven_building_army_primitive:0 "巴拉德·埃勒纳斯"
+elven_building_army_primitive_desc:0 "一个古老而神秘的守护者教团，保卫世界免受一切外部威胁。"
 
 ##############
 ### ARMIES ###
 ##############
 
-elven_primitive_army:0 "Maethoren Elenath"
+elven_primitive_army:0 "玛瑟伦·埃勒纳斯"
 
 ########################
 ### PLANET MODIFIERS ###
 ########################
 
-elven_avari_ring_modifier:0 "Avari Ring"
-elven_avari_ring_modifier_desc:0 "An artificial orbital ring that both alters the climate based on whomever resides as well as providing easy transport to orbit."
+elven_avari_ring_modifier:0 "阿瓦里星环"
+elven_avari_ring_modifier_desc:0 "一种人造轨道环，既能按居住者改变气候，又能提供便捷的轨道交通。"
 
-elven_avari_shield_modifier:0 "Avari Shield"
-elven_avari_shield_modifier_desc:0 "This world is encased by an immense shield that protects from attacks and calms the populace on the surface."
+elven_avari_shield_modifier:0 "阿瓦里护盾"
+elven_avari_shield_modifier_desc:0 "这个世界被一面巨大的护盾包覆，既能抵御攻击，又能安抚地表民众。"
 
-elven_mineral_poor:1 "Poor Quality Minerals"
-elven_mineral_poor_desc:1 "It is unknown if this planet simply formed this way, or if some unknown race once stripped it of its more valuable resources. However, we do know that the minerals present on this planet are of unusally poor quality."
+elven_mineral_poor:1 "劣质矿物"
+elven_mineral_poor_desc:1 "不知道这颗行星是天生如此，还是曾有某个未知种族掠走了它较有价值的资源。不过我们知道，这颗行星上的矿物质量异常低劣。"
 
-elven_natural_beauty:0 "Natural Beauty"
-elven_natural_beauty_desc:0 "The scenery on this planet is simply beautiful, anyone living on this planet will be constantly finding new wonders to behold."
+elven_natural_beauty:0 "自然美景"
+elven_natural_beauty_desc:0 "这颗行星的景色美不胜收，住在这里的人总能不断发现新的奇观。"
 
-elven_irradiated_planet:0 "Irradiated"
-elven_irradiated_planet_desc:0 "Some long-ago calamity rendered this planet rather heavily irradiated."
+elven_irradiated_planet:0 "辐照污染"
+elven_irradiated_planet_desc:0 "某场久远的灾祸使这颗行星遭受了相当严重的辐射污染。"
 
-elven_treant_harmony:0 "Phytovitalization"
-elven_treant_harmony_desc:0 "Each §YTreant§! increases habitability and amenities of this planet by §G1%§!"
+elven_treant_harmony:0 "植物活化"
+elven_treant_harmony_desc:0 "每个§Y树人§!使该行星的宜居度与舒适度提高§G1%§!"
 
 ##############
 ### EVENTS ###
 ##############
 
-elven_leader_events.33.name:0 "Substance Abuser"
-elven_leader_events.33.desc:0 "§R[deceased_leader.GetName]§!'s unhealthy lifestyle has come to its logical conclusion. After prolonged failure to report for duty, [deceased_leader.GetSheHe] was found dead. Investigation has determined overdose of an illicit substance to be the cause of death."
+elven_leader_events.33.name:0 "药物滥用者"
+elven_leader_events.33.desc:0 "§R[deceased_leader.GetName]§!不健康的生活方式终于有了合乎逻辑的结局。[deceased_leader.GetSheHe]长期未到岗报到后，被发现已经死亡。调查认定死因为违禁药物过量。"
 
-decision_elven_remove_tir_aranad:0 "Raze Tir Aranad"
-decision_elven_remove_tir_aranad_desc:0 "Find a way to get rid of the oddly alien tower for good!"
-decision_elven_remove_sentient_dragons:0 "Exterminate Sentient Dragons"
-decision_elven_remove_sentient_dragons_desc:0 "Find a way to banish the dragons from our reality for good."
-decision_elven_remove_gardens_of_heaven:0 "Raze Gardens of Heaven"
-decision_elven_remove_gardens_of_heaven_desc:0 "Make more space by razing the useless and bourgeois Gardens of Heaven."
-decision_elven_remove_malevolent_groves:0 "Burn Malevolent Groves"
-decision_elven_remove_malevolent_groves_desc:0 "Use incendiary methods to clear out the Malevolent Groves."
-decision_elven_remove_ice_spires:0 "Remove Ice Spires"
-decision_elven_remove_ice_spires_desc:0 "Using carefully places explosives, clear out the Ice Spires."
-decision_elven_remove_ice_blossoms:0 "Weed Out Ice Blossoms"
-decision_elven_remove_ice_blossoms_desc:0 "Exterminate the useless fields of Ice Blossoms."
-decision_elven_remove_murrpau_sanguine:0 "Exterminate Murrpau Sanguine"
-decision_elven_remove_murrpau_sanguine_desc:0 "Start a program to eliminate the Murrpau scourge forever."
-decision_elven_remove_feral_fairies:0 "Exterminate Omophagous Faeries"
-decision_elven_remove_feral_fairies_desc:0 "Eliminate the Omophagous Faeries by any means possible."
-decision_elven_remove_klepto_fairies:0 "Exterminate Kleptomanic Faeries"
-decision_elven_remove_klepto_fairies_desc:0 "Purge the faeries from every perch, nook, and cranny!"
-decision_elven_remove_glowing_forests:0 "Burn Glowing Forests"
-decision_elven_remove_glowing_forests_desc:0 "Burn away the Glowing Forests."
+decision_elven_remove_tir_aranad:0 "夷平永恒之塔"
+decision_elven_remove_tir_aranad_desc:0 "想办法把这座怪异得像异星造物的高塔彻底清除掉！"
+decision_elven_remove_sentient_dragons:0 "消灭智慧之龙"
+decision_elven_remove_sentient_dragons_desc:0 "想办法把龙永远逐出我们的现实。"
+decision_elven_remove_gardens_of_heaven:0 "夷平天堂花园"
+decision_elven_remove_gardens_of_heaven_desc:0 "夷平无用又资产阶级的天堂花园，腾出更多空间。"
+decision_elven_remove_malevolent_groves:0 "焚毁恶意树林"
+decision_elven_remove_malevolent_groves_desc:0 "用纵火手段清除恶意树林。"
+decision_elven_remove_ice_spires:0 "移除冰之尖塔"
+decision_elven_remove_ice_spires_desc:0 "使用精心布置的炸药，清除冰之尖塔。"
+decision_elven_remove_ice_blossoms:0 "铲除冰花"
+decision_elven_remove_ice_blossoms_desc:0 "消灭大片无用的冰花田。"
+decision_elven_remove_murrpau_sanguine:0 "消灭默尔波血兽"
+decision_elven_remove_murrpau_sanguine_desc:0 "启动一项永远根除默尔波之灾的计划。"
+decision_elven_remove_feral_fairies:0 "消灭噬人仙灵"
+decision_elven_remove_feral_fairies_desc:0 "不择手段地铲除噬人仙灵。"
+decision_elven_remove_klepto_fairies:0 "消灭偷窃癖仙灵"
+decision_elven_remove_klepto_fairies_desc:0 "把仙灵从每一处栖台、角落和缝隙里清理干净！"
+decision_elven_remove_glowing_forests:0 "焚毁发光森林"
+decision_elven_remove_glowing_forests_desc:0 "把发光森林烧个干净。"
 
 ####################
 ### STAR CLASSES ###
 ####################
 
-sc_elven_prismatic:1 "Prismatic Star"
-sc_elven_prismatic_black_hole:1 "Prismatic Black Hole"
+sc_elven_prismatic:1 "绚丽恒星"
+sc_elven_prismatic_black_hole:1 "绚丽黑洞"
 sc_elven_binary_1:1 "$sc_binary_1$"
 sc_elven_binary_2:1 "$sc_binary_1$"
 sc_elven_binary_3:1 "$sc_binary_1$"
@@ -266,68 +266,68 @@ sc_elven_binary_6:1 "$sc_binary_1$"
 sc_elven_binary_prismatic_black_hole:1 "$sc_binary_1$"
 sc_elven_trinary_1:1 "$sc_trinary_1$"
 sc_elven_trinary_2:1 "$sc_trinary_1$"
-sc_elven_sexenary_1:1 "Sexenary Stars"
-sc_elven_septenary_1:1 "Septenary Stars"
-sc_elven_septenary_2:1 "Septenary Stars"
-sc_elven_super_1:1 "Quindenary Stars"
+sc_elven_sexenary_1:1 "六合星"
+sc_elven_septenary_1:1 "七合星"
+sc_elven_septenary_2:1 "七合星"
+sc_elven_super_1:1 "十五合星"
 sc_elven_gaul:1 "$sc_binary_1$"
 sc_elven_imperial:1 "$sc_pulsar$"
-sc_elven_polydora:1 "Class F Star"
+sc_elven_polydora:1 "F型恒星"
 
 ############
 ### JOBS ###
 ############
 
-job_elven_archaeologist:0 "Archaeologist"
-job_elven_archaeologist_plural:0 "Archaeologists"
-job_elven_archaeologist_desc:0 "The eternal mystery of the world is its comprehensibility."
-job_elven_archaeologist_effect_desc:0 "£job_elven_archaeologist£ $job_elven_archaeologist_plural$ turn £consumer_goods£ §Y$consumer_goods$§! into £society£ and £engineering£ §YResearch Points§! for new technologies"
-mod_job_elven_archaeologist_add:0 "$job_elven_archaeologist$ Jobs"
-mod_job_elven_archaeologist_per_pop:0 "§G+1§! $job_elven_archaeologist$ Job per $VALUE$ Pops"
-mod_job_elven_archaeologist_per_pop_short:0 "\n§G+1§! £mod_elven_archaeologist_add£ per $VALUE$ £pop£"
+job_elven_archaeologist:0 "考古学家"
+job_elven_archaeologist_plural:0 "考古学家"
+job_elven_archaeologist_desc:0 "世界永恒的奥秘在于它是可以理解的。"
+job_elven_archaeologist_effect_desc:0 "£job_elven_archaeologist£$job_elven_archaeologist_plural$将£consumer_goods£§Y$consumer_goods$§!转化为用于研发新科技的£society£和£engineering£§Y研究点数§!"
+mod_job_elven_archaeologist_add:0 "$job_elven_archaeologist$岗位"
+mod_job_elven_archaeologist_per_pop:0 "每$VALUE$人口§G+1§! $job_elven_archaeologist$岗位"
+mod_job_elven_archaeologist_per_pop_short:0 "\n每$VALUE$£pop£§G+1§! £mod_elven_archaeologist_add£"
 
 #######################
 ### PLANET FEATURES ###
 #######################
 
 # GENERIC #
-d_elven_start_ruins:0 "Ancient Ruins"
-d_elven_start_ruins_desc:0 "Sparsely populated ancient dwellings that haven't been in wide use for millennia. Of little value today, but could be cleared for modern infrastructure."
+d_elven_start_ruins:0 "远古遗迹"
+d_elven_start_ruins_desc:0 "人烟稀少的古老住宅区，数千年来未被广泛使用。如今价值不大，但可以清理出来修建现代基础设施。"
 
 # AYLEID #
 
-d_elven_planetary_tir_aranad:0 "Tir Aranad"
-d_elven_planetary_tir_aranad_desc:0 "Commonly referred to as the Eternal Tower, this immense spire is so tall it requires pressurization at its highest levels. Built at some point in pre-history, it has always been the seat of the reigning power. The tower is fashioned of stone yet appears to be impervious to even modern weaponry. Accordingly, theories as to how this can be vary wildly. Aside from housing rulers over all of history, the tower has also been the home of a number of researchers desperately trying to divine the true nature of the structure.\n§GWill be converted when terraforming into an Ecumenopolis!§!"
+d_elven_planetary_tir_aranad:0 "永恒之塔"
+d_elven_planetary_tir_aranad_desc:0 "通常被称为永恒之塔。这座巨大的尖塔高到顶层必须加压。它建于史前某个时期，一直是当权者的所在地。塔身以石料砌成，却似乎连现代武器都无法损伤，关于其原理的理论因而五花八门。除了历代统治者，塔中还住着许多拼命想弄清这座建筑真正本质的研究者。\n§G改造为理想城时将被转换！§!"
 
-d_elven_planetary_frensca_tol_blocker:0 "£blocker£ Frensca Tol"
-d_elven_planetary_frensca_tol_blocker_desc:0 "An immense floating continent that at first glance seems to defy physics. A closer look reveals an advanced network of ancient devices that keep the continent afloat in the sky. The origins of this continent are a hotly argued topic among academics. There are records of its existence going back millennia, but no one is clear exactly who created this wonder of science. Presently the surface is entirely wild and would require an investment in infrastructure to make it liveable.\n§GWill be converted when terraforming into an Ecumenopolis!§!"
+d_elven_planetary_frensca_tol_blocker:0 "£blocker£弗伦斯卡浮岛"
+d_elven_planetary_frensca_tol_blocker_desc:0 "一块乍看之下违背物理定律的巨大浮空大陆。细看便会发现，是一套先进的古代装置网络让它悬浮于天空。这块大陆的起源是学者们热烈争论的话题。关于它存在的记录可追溯数千年，却没人清楚这一科学奇迹究竟出自谁手。目前地表完全是荒野，需要投资基础设施才能宜居。\n§G改造为理想城时将被转换！§!"
 
-d_elven_planetary_frensca_tol:0 "Frensca Tol"
-d_elven_planetary_frensca_tol_desc:0 "An immense floating continent that at first glance seems to defy physics. A closer look reveals an advanced network of ancient devices that keep the continent afloat in the sky. The origins of this continent are a hotly argued topic among academics. There are records of its existence going back millennia, but no one is clear exactly who created this wonder of science. The overgrowth has been managed and modern infrastructure has now been added allowing the continent to be settled for perhaps the first time in several millennia.\n§GWill be converted when terraforming to an Ecumenopolis!§!"
+d_elven_planetary_frensca_tol:0 "弗伦斯卡浮岛"
+d_elven_planetary_frensca_tol_desc:0 "一块乍看之下违背物理定律的巨大浮空大陆。细看便会发现，是一套先进的古代装置网络让它悬浮于天空。这块大陆的起源是学者们热烈争论的话题。关于它存在的记录可追溯数千年，却没人清楚这一科学奇迹究竟出自谁手。疯长的植被已得到治理，现代基础设施也已建成，这块大陆或许数千年来首次可以定居了。\n§G改造为理想城时将被转换！§!"
 
 # SIDH #
 
-d_elven_planetary_light_of_altanis:0 "Light of Altanis"
-d_elven_planetary_light_of_altanis_desc:0 "A giant pulsing beacon of light sent out into the vastness of space. A concept borne of the mind of the philosopher Altanis (during one of her famous carousing celebrations). The beacon austensibly sends a message of peace and joy to the universe itself. Whether or not the universe cares is a question still debated."
+d_elven_planetary_light_of_altanis:0 "阿尔塔尼斯之光"
+d_elven_planetary_light_of_altanis_desc:0 "向浩瀚太空发出的巨大脉动光柱。这个构想诞生于哲学家阿尔塔尼斯（在她某次著名的狂欢庆典上）的脑中。据称这座灯塔向宇宙本身传递和平与欢乐的讯息。宇宙在不在乎，仍是个争论中的问题。"
 
-d_elven_planetary_daerlas_mina_blocker:0 "£blocker£ Daerlas Mina"
-d_elven_planetary_daerlas_mina_blocker_desc:0 "Ancient Sidh legends claim that Lord Mina, tired of the constant celebratory atmosphere in his subjects, decided to construct a city for the sole purpose of merryment. Whether or not this story was true no longer matters as today the city is a non-stop party from one end to the other."
+d_elven_planetary_daerlas_mina_blocker:0 "£blocker£达尔拉斯米娜"
+d_elven_planetary_daerlas_mina_blocker_desc:0 "古老的希德传说称，米娜领主厌倦了臣民没完没了的庆祝气氛，决定专门建造一座城市供人寻欢作乐。故事是真是假已不重要，因为如今这座城从头到尾都是不停歇的派对。"
 
-d_elven_planetary_daerlas_mina:0 "Daerlas Mina"
+d_elven_planetary_daerlas_mina:0 "达尔拉斯米娜"
 d_elven_planetary_daerlas_mina_desc:0 "$d_elven_planetary_daerlas_mina_blocker_desc$"
 
-d_elven_planetary_aerostat_plantations:0 "Aerostat Plantations"
-d_elven_planetary_aerostat_plantations_desc:0 "A great Sidh farmer, who's name has been lost to history, once said that crops prefer peace and quiet. Something one is hard pressed to find in any Sidh dwelling. To remedy this unfortunate situation, as well as to get unsightly crops as far away as possible, large aerostat platforms were devised which were capable of carrying vast fields of plantlife. Now the Sidh can enjoy natural beauty around their homes and also not starve."
+d_elven_planetary_aerostat_plantations:0 "浮空种植园"
+d_elven_planetary_aerostat_plantations_desc:0 "一位名字已被历史遗忘的伟大希德农夫曾说，庄稼喜欢清静——这在任何希德住处都很难找到。为了挽救这一不幸局面，同时把碍眼的庄稼挪得越远越好，人们设计出能承载大片农田的大型浮空平台。如今希德人既能在家周围享受自然美景，又不至于饿肚子。"
 
-d_elven_healing_spring:0 "Spring of Fertility"
-d_elven_healing_spring_desc:0 "Existing well before written history, this wellspring has been proven to provide a boost to fertility with a small sip. It is now customary for couples the world over to make a ritual pilgrimage to taste the waters."
+d_elven_healing_spring:0 "生育之泉"
+d_elven_healing_spring_desc:0 "这眼泉水早在有文字记载之前便已存在，经证实小酌一口即可增进生育力。如今各地夫妇依照习俗前来朝圣，品尝泉水。"
 
 d_elven_planetary_glowing_forests:0 "$d_drow_planetary_glowing_forests$"
 d_elven_planetary_glowing_forests_desc:0 "$d_drow_planetary_glowing_forests_desc$"
 
 # ARCHEOLOGY RELATED #
 
-d_elven_planetary_elenyas_gate:0 "Elenya's Gate"
+d_elven_planetary_elenyas_gate:0 "艾伦雅之门"
 d_elven_planetary_elenyas_gate_desc:0 "<UNUSED: former Sidh feature, probably needs cleanup>"
 
 #######################
@@ -385,14 +385,14 @@ d_elven_lunari_moon_desc:0 "$d_elven_lunari_moon$"
 ###      Custom stuff      ##
 #############################
 
-elven_unity_to_research_conversion:0 "Arcane Societies"
+elven_unity_to_research_conversion:0 "奥秘社团"
 elven_unity_to_research_conversion_desc:0 ""
 
-elven_unity_to_research_conversion_research:0 "Arcane Societies"
+elven_unity_to_research_conversion_research:0 "奥秘社团"
 elven_unity_to_research_conversion_research_desc:0 ""
 
-mod_country_base_physics_research_produces_add:0 "£physics£ Monthly Physics Research"
-mod_country_base_society_research_produces_add:0 "£society£ Monthly Society Research"
-mod_country_base_engineering_research_produces_add:0 "£engineering£ Monthly Engineering Research"
+mod_country_base_physics_research_produces_add:0 "£physics£每月物理学研究"
+mod_country_base_society_research_produces_add:0 "£society£每月社会学研究"
+mod_country_base_engineering_research_produces_add:0 "£engineering£每月工程学研究"
 
-mod_planet_building_planetary_shield_generator_build_speed_mult:0 "Planetary Shield Generator Build Speed"
+mod_planet_building_planetary_shield_generator_build_speed_mult:0 "行星护盾发生器建造速度"

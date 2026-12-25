@@ -1,78 +1,78 @@
 ﻿l_simp_chinese:
   # Ruler
-  elven_accident_events.210.name:0 "§RParricide§!"
-  elven_accident_events.210.desc:0 "§R[assassinated_leader.GetName]§! has been murdered at the hands of [assassinated_leader.GetHerHis] [Root.GetSpeciesSpawnNamePlural]. The general populace have reacted to the news with expressions of alarm over what else §R[assassinated_leader.GetName]§! might have failed at during life."
+  elven_accident_events.210.name:0 "§R弑亲§!"
+  elven_accident_events.210.desc:0 "§R[assassinated_leader.GetName]§!死于[assassinated_leader.GetHerHis]的[Root.GetSpeciesSpawnNamePlural]之手。民众闻讯后惊恐不已，纷纷猜测§R[assassinated_leader.GetName]§!生前还在哪些方面失职。"
 
-  elven_accident_events.211.name:0 "§RAssassination Attempt§!"
-  elven_accident_events.211.desc:0 "A plot by §R[assassin_leader.GetName]§! to assassinate §R[surviving_leader.GetName]§! has just been foiled! The plot was intricate and would have been successful if not for the quick thinking of §R[surviving_leader.GetName]§!."
-  elven_accident_events.211.a:0 "Failed planning is the mark of a poor leader. Put [assassin_leader.GetHerHim] to death!"
-  elven_accident_events.211.b:0 "Plan better next time."
+  elven_accident_events.211.name:0 "§R刺杀企图§!"
+  elven_accident_events.211.desc:0 "§R[assassin_leader.GetName]§!刺杀§R[surviving_leader.GetName]§!的阴谋刚刚被挫败！计划相当周密，若非§R[surviving_leader.GetName]§!反应机敏，本可得手。"
+  elven_accident_events.211.a:0 "谋划失败正是无能领袖的标志。处死[assassin_leader.GetHerHim]！"
+  elven_accident_events.211.b:0 "下次计划周全点。"
 
   # Governor
-  elven_accident_events.220.name:0 "§RMurder§!"
-  elven_accident_events.220.desc:0 "§R[assassinated_leader.GetName]§!'s mangled body has been found lying in a pool of blood in [assassinated_leader.GetHerHis] mansion. A variety of possible motives exist. It is known [assassinated_leader.GetName] was in a disagreement with [assassinated_leader.GetHerHis] children as well as with several council members regarding recent policies."
+  elven_accident_events.220.name:0 "§R谋杀§!"
+  elven_accident_events.220.desc:0 "§R[assassinated_leader.GetName]§!血肉模糊的尸体被发现倒在[assassinated_leader.GetHerHis]宅邸的血泊中。可能的动机多种多样。已知[assassinated_leader.GetName]与[assassinated_leader.GetHerHis]子女以及数名议会成员在近期政策上存在分歧。"
 
-  elven_accident_events.221.name:0 "§RAttempted Murder§!"
-  elven_accident_events.221.desc:0 "Urgent news! §R[assassin_leader.GetName]§! has been caught red-handed in the assassination attempt of [assassinated_leader.GetName]. [assassin_leader.GetName] was executed for having the poor sense to be caught!"
+  elven_accident_events.221.name:0 "§R谋杀未遂§!"
+  elven_accident_events.221.desc:0 "紧急消息！§R[assassin_leader.GetName]§!在试图刺杀[assassinated_leader.GetName]时被当场抓获。[assassin_leader.GetName]已因蠢到被抓而遭处决！"
 
-  elven_accident_events.222.name:0 "§RAssassination Attempt§!"
-  elven_accident_events.222.desc:0 "Urgent news! §R[assassin_leader.GetName]§! has been caught red-handed in the assassination attempt of §R[assassinated_leader.GetName]§!. Given the sloppiness of the attempt, the council decided to execute §R[assassin_leader.GetName]§! in order to promote better planning. Unfortunately [assassinated_leader.GetName] succumbed to [assassinated_leader.GetHerHis] wounds a few hours after the incident."
+  elven_accident_events.222.name:0 "§R刺杀企图§!"
+  elven_accident_events.222.desc:0 "紧急消息！§R[assassin_leader.GetName]§!在试图刺杀§R[assassinated_leader.GetName]§!时被当场抓获。鉴于行动之草率，议会决定处决§R[assassin_leader.GetName]§!以倡导周密计划。不幸的是，[assassinated_leader.GetName]在事发数小时后伤重不治。"
 
   # Scientist
 
-  elven_accident_events.230.name:0 "§RMurdered§!"
-  elven_accident_events.230.desc:0 "§R[assassinated_leader.GetName]§! Has been murdered by one of [assassinated_leader.GetHisHer] subordinates! Which one might be impossible to ascertain given that every one seemed to have a potential motive as well as opportunity to kill [assassinated_leader.GetHerHim]."
+  elven_accident_events.230.name:0 "§R遇害§!"
+  elven_accident_events.230.desc:0 "§R[assassinated_leader.GetName]§!被[assassinated_leader.GetHisHer]某个下属杀害了！究竟是哪一个恐怕无从查明，因为人人似乎都有杀害[assassinated_leader.GetHerHim]的动机和机会。"
 
-  elven_accident_events.231.name:0 "§RExperiment Gone Awry§!"
-  elven_accident_events.231.desc:0 "§R[assassinated_leader.GetName]§! has just died due to an unfortunate laboratory accident. One of [assassinated_leader.GetHisHer] assistants was instrumental in mitigating further damage and the science council assures us this individual is a well suited replacement. We are assured that rumors of this assistant being involved in the accident are pure fiction."
+  elven_accident_events.231.name:0 "§R实验出了岔子§!"
+  elven_accident_events.231.desc:0 "§R[assassinated_leader.GetName]§!刚刚在一场不幸的实验室事故中身亡。[assassinated_leader.GetHisHer]的一名助手在阻止损失扩大方面功不可没，科学议会向我们保证此人是合适的继任者。我们还得到保证，关于这名助手与事故有关的传言纯属虚构。"
 
-  elven_accident_events.232.name:0 "§RFeud§!"
-  elven_accident_events.232.desc:0 "It has come to our attention that §R[assassinated_leader.GetName]§! and §R[assassin_leader.GetName]§! have been in an ongoing feud. The culmination of which almost resulted in both of their deaths accidentally as they were each trying to sabotage the others research. The council has requested advice on how to handle the situation."
-  elven_accident_events.232.a:0 "Donate both of their bodies to science!"
-  elven_accident_events.232.b:0 "Let them fight."
+  elven_accident_events.232.name:0 "§R宿怨§!"
+  elven_accident_events.232.desc:0 "我们注意到§R[assassinated_leader.GetName]§!与§R[assassin_leader.GetName]§!长期不和。矛盾的顶点是两人试图互相破坏对方的研究，险些双双意外丧命。议会就如何处理此事征询意见。"
+  elven_accident_events.232.a:0 "把他俩的遗体都捐给科学！"
+  elven_accident_events.232.b:0 "让他们打去吧。"
 
   # Generic
 
-  elven_accident_events.240.name:0 "§REnraged Priestess§!"
-  elven_accident_events.240.desc:0 "Unfortunately for [assassinated_leader.GetHerHim], §R[assassinated_leader.GetName]§! has accidentally stumbled upon a furious priestess. But [assassinated_leader.GetSheHe] did not die in vain - [assassinated_leader.GetHerHis] death has fortunately assuaged the anger of the priestess and no further deaths have been reported."
+  elven_accident_events.240.name:0 "§R盛怒的女祭司§!"
+  elven_accident_events.240.desc:0 "对[assassinated_leader.GetHerHim]来说很不幸，§R[assassinated_leader.GetName]§!意外撞上了一位暴怒的女祭司。不过[assassinated_leader.GetSheHe]没有白死——[assassinated_leader.GetHerHis]的死所幸平息了女祭司的怒火，此后再无死亡报告。"
 
-  elven_accident_events.241.name:0 "§RCarelessness§!"
-  elven_accident_events.241.desc:0 "§R[assassinated_leader.GetName]§! was casually walking down the narrow street when [assassinated_leader.GetSheHe] suddenly realized there was a dagger sticking out of [assassinated_leader.GetHerHis] back! A teachable moment for us all. Never let your guard down!"
+  elven_accident_events.241.name:0 "§R粗心大意§!"
+  elven_accident_events.241.desc:0 "§R[assassinated_leader.GetName]§!正悠闲地走在窄街上，忽然发现[assassinated_leader.GetHerHis]背上插着一把匕首！对我们所有人都是一堂生动的课：任何时候都别放松警惕！"
 
-  elven_accident_events.242.name:0 "§RWhims of a Priestess§!"
-  elven_accident_events.242.desc:0 "§R[assassinated_leader.GetName]§! has been eaten alive by spiders at the whim of a priestess! On the positive side, the Goddess' favorite arthropods will now be well fed for some time."
+  elven_accident_events.242.name:0 "§R女祭司的一时兴起§!"
+  elven_accident_events.242.desc:0 "§R[assassinated_leader.GetName]§!因一位女祭司的一时兴起，被蜘蛛活活吃掉了！往好处想，女神钟爱的节肢动物能饱上一阵子了。"
 
-  elven_accident_events.243.name:0 "§RDisappearance§!"
-  elven_accident_events.243.desc:0 "§R[assassinated_leader.GetName]§! has suddenly disappeared! No sign of  [assassinated_leader.GetHerHis] body or any message of vengeance has been found. This indicates [assassinated_leader.GetSheHe] is dead or has vanished like a coward. In either case [assassinated_leader.GetSheHe] is no longer relevant and further investigation is not required."
+  elven_accident_events.243.name:0 "§R失踪§!"
+  elven_accident_events.243.desc:0 "§R[assassinated_leader.GetName]§!突然失踪了！既没找到[assassinated_leader.GetHerHis]尸体，也没有任何复仇宣言。这表明[assassinated_leader.GetSheHe]要么死了，要么像懦夫一样跑了。无论哪种情况，[assassinated_leader.GetSheHe]都已无关紧要，无需进一步调查。"
 
-  elven_accident_events.244.name:0 "§RDisappearance§!"
-  elven_accident_events.244.desc:0 "§R[assassinated_leader.GetName]§! has suddenly disappeared! No sign of  [assassinated_leader.GetHerHis] body has been found. There appears to be rumors that [assassinated_leader.GetName] fell into an acid lake. Curiously there are no known acid lakes in the nearby vicinity."
+  elven_accident_events.244.name:0 "§R失踪§!"
+  elven_accident_events.244.desc:0 "§R[assassinated_leader.GetName]§!突然失踪了！没有找到[assassinated_leader.GetHerHis]尸体的任何踪迹。有传言说[assassinated_leader.GetName]掉进了酸湖。奇怪的是，附近并无任何已知的酸湖。"
 
-  elven_accident_events.245.name:0 "§RWhims of the Goddess§!"
-  elven_accident_events.245.desc:0 "The Goddess has demanded a worthy sacrifice and our [Root.GetRulerTitle] is willing to do anything for her favor. Who could be more worthy than §R[assassinated_leader.GetName]§!? Besides, it's about time [assassinated_leader.GetSheHe] is replaced with a more loyal and useful individual. Praise the Goddess!"
+  elven_accident_events.245.name:0 "§R女神的心血来潮§!"
+  elven_accident_events.245.desc:0 "女神索要一份配得上她的祭品，而我们的[Root.GetRulerTitle]为博取她的青睐什么都肯做。还有谁比§R[assassinated_leader.GetName]§!更配得上？何况也该换一个更忠诚、更有用的人来顶替[assassinated_leader.GetSheHe]了。赞美女神！"
 
-  elven_accident_events.246.name:0 "§RSuicide Surely§!"
-  elven_accident_events.246.desc:0 "§R[assassinated_leader.GetName]§! has been found to have committed suicide! [assassinated_leader.GetSheHeCap] somehow managed to simultaneously jump to [assassinated_leader.GetHerHis] death as well as inflict multiple fatal stabbing wounds on [assassinated_leader.GetHerHis] person. The lead investigator is quoted as saying it was likely the best planned suicide ever conceived."
+  elven_accident_events.246.name:0 "§R自杀无疑§!"
+  elven_accident_events.246.desc:0 "§R[assassinated_leader.GetName]§!被认定为自杀！[assassinated_leader.GetSheHeCap]竟设法一边跳楼身亡，一边在[assassinated_leader.GetHerHis]身上留下多处致命刺伤。首席调查员称，这大概是有史以来计划得最周密的自杀。"
 
-  elven_accident_events.247.name:0 "§RAssassination Narrowly Avoided§!"
-  elven_accident_events.247.desc:0 "§R[surviving_leader.GetName]§! barely managed to avoid an attempt on [surviving_leader.GetHerHis] life! The culprits have already been dealt with as their plot was not sufficient to hide their identities. The experience however as left §R[surviving_leader.GetName]§! changed for the worse."
+  elven_accident_events.247.name:0 "§R惊险躲过刺杀§!"
+  elven_accident_events.247.desc:0 "§R[surviving_leader.GetName]§!惊险地躲过了一次针对[surviving_leader.GetHerHis]性命的袭击！由于阴谋不足以掩盖身份，凶手已被处置。然而这段经历让§R[surviving_leader.GetName]§!性情大变，今不如昔。"
 
-  elven_accident_events.248.name:0 "§RAssassination Narrowly Avoided§!"
-  elven_accident_events.248.desc:0 "§R[surviving_leader.GetName]§! barely managed to avoid an attempt on [surviving_leader.GetHerHis] life! The culprits have already been dealt with as their plot was not sufficient to hide their identities. The experience has apparently rejuvenated §R[surviving_leader.GetName]§!. [surviving_leader.GetSheHeCap] is even more productive than previously!"
+  elven_accident_events.248.name:0 "§R惊险躲过刺杀§!"
+  elven_accident_events.248.desc:0 "§R[surviving_leader.GetName]§!惊险地躲过了一次针对[surviving_leader.GetHerHis]性命的袭击！由于阴谋不足以掩盖身份，凶手已被处置。这段经历显然让§R[surviving_leader.GetName]§!焕发了活力。[surviving_leader.GetSheHeCap]的效率比以往更高了！"
 
-  elven_accident_events.249.name:0 "§RMurder They Said§!"
-  elven_accident_events.249.desc:0 "We have just heard that §R[assassin_leader.GetName]§! has been killed by §R[assassinated_leader.GetName]§!! It turns out that §R[assassin_leader.GetName]§! was directly involved in a botched assassination attempt of §R[assassinated_leader.GetName]§!. In order to save us all the trouble of dealing with an inept leader, §R[assassinated_leader.GetName]§! dealt with the problem for us by fatally stabbing §R[assassin_leader.GetName]§!. The kill was quick and investigators have noted was at an exceptionally difficult angle. Clearly §R[assassinated_leader.GetName]§! is an expert with a blade!"
+  elven_accident_events.249.name:0 "§R听说出了命案§!"
+  elven_accident_events.249.desc:0 "刚刚听说§R[assassin_leader.GetName]§!被§R[assassinated_leader.GetName]§!杀了！原来§R[assassin_leader.GetName]§!直接参与了一场搞砸的、针对§R[assassinated_leader.GetName]§!的刺杀。为省去大家应付无能领袖的麻烦，§R[assassinated_leader.GetName]§!替我们解决了问题——一刀捅死了§R[assassin_leader.GetName]§!。下手干脆利落，调查员指出刺入角度极为刁钻。§R[assassinated_leader.GetName]§!显然是用刀的行家！"
 
   # Admiral/General
 
-  elven_accident_events.250.name:0 "§RUnfortunate Accident§!"
-  elven_accident_events.250.desc:0 "Regrettably, admiral §R[assassinated_leader.GetName]§! has tragically died during a planned drill. [assassinated_leader.GetHerHisCap] neck broke after a bad fall during a collision. More importantly, the ship is perfectly fine and undamaged."
+  elven_accident_events.250.name:0 "§R不幸的意外§!"
+  elven_accident_events.250.desc:0 "遗憾的是，§R[assassinated_leader.GetName]§!上将在一次计划内演习中不幸身亡。[assassinated_leader.GetHerHisCap]颈部在一次碰撞中重摔折断。更重要的是，舰船完好无损。"
 
-  elven_accident_events.251.name:0 "§RTraining Accident?§!"
-  elven_accident_events.251.desc:0 "During a recent training exercise, general §R[assassinated_leader.GetName]§! was somehow fatally hit by actual live fire. Investigators note that all weapons in the exercise were non-lethal by design and that no eye witnesses to the event have been found. Further inquiry has therefore been deemed pointless and the matter has officially been declared an accident."
+  elven_accident_events.251.name:0 "§R训练事故？§!"
+  elven_accident_events.251.desc:0 "在最近一次训练中，§R[assassinated_leader.GetName]§!将军不知怎地被实弹击中身亡。调查员指出演习中的所有武器在设计上都是非致命的，且找不到任何目击者。因此进一步调查被认为毫无意义，此事正式宣布为意外。"
 
-  elven_accident_events.252.name:0 "§RAssassination Avoided§!"
-  elven_accident_events.252.desc:0 "§R[surviving_leader.GetName]§! recently fought off an attack by a would-be assassin! The assassin was regrettably eviscerated by [surviving_leader.GetName] and as such could provide no information on potential perpetrators. Reports of the disappearance of several high ranking officers shortly after the incident could indicate [surviving_leader.GetName] has already dealt with the problem."
+  elven_accident_events.252.name:0 "§R刺杀落空§!"
+  elven_accident_events.252.desc:0 "§R[surviving_leader.GetName]§!最近击退了一名刺客！遗憾的是刺客被[surviving_leader.GetName]开膛破肚，因而无法提供幕后主使的任何信息。事发后不久数名高级军官失踪的报告，或许说明[surviving_leader.GetName]已经把问题解决了。"
 
-  elven_accident_events.253.name:0 "§RAssassination Avoided§!"
-  elven_accident_events.253.desc:0 "During a recent training exercise, an assassination attempt was made against general §R[assassinated_leader.GetName]§!. Fortunately [assassinated_leader.GetSheHe] managed to not only evade the attempt but also kill the assassin! We are told the culprits have already been dealt with and that the army suffered no reduction in readiness."
+  elven_accident_events.253.name:0 "§R刺杀落空§!"
+  elven_accident_events.253.desc:0 "在最近一次训练中，有人企图刺杀§R[assassinated_leader.GetName]§!将军。所幸[assassinated_leader.GetSheHe]不仅躲过了袭击，还击毙了刺客！据称幕后主使已被处置，军队战备丝毫未受影响。"
