@@ -4,68 +4,68 @@
 # System Initializers
 ####################################
 
-drow_system_eilistraee_initializer_NAME:0 "Prismatic Provenance"
-drow_system_eilistraee_initializer_DESC:0 "§LYour people live under the colorful skies of a prismatic star and its black hole companion.§!\n\n$system_initializer_DESC$"
+drow_system_eilistraee_initializer_NAME:0 "绚丽起源地"
+drow_system_eilistraee_initializer_DESC:0 "§L你的人民生活在一颗绚丽恒星及其黑洞伴星的缤纷天空之下。§!\n\n$system_initializer_DESC$"
 
 ####################################
 # Traits
 ####################################
 
 # Anorim immortality trait
-trait_drow_anorim_immortality:0 "Evergleam"
-trait_drow_anorim_immortality_desc:0 "Into the stars, they fled in fear, and therein found death. But among the stars, they lived in love, and therein death could not reach."
-trait_drow_anorim_curse:0 "Evergloom"
-trait_drow_anorim_curse_desc:0 "$eos_galtaereth_she_color$ is not done exacting revenge on those who once coveted $eos_galtaereth_her_color$ divinity."
+trait_drow_anorim_immortality:0 "永辉"
+trait_drow_anorim_immortality_desc:0 "他们怀着恐惧逃入群星，却在那里遇见死亡。但在群星之间，他们心怀爱意而活，死亡便再也无从触及。"
+trait_drow_anorim_curse:0 "永暮"
+trait_drow_anorim_curse_desc:0 "$eos_galtaereth_she_color$对那些曾觊觎$eos_galtaereth_her_color$神性之人的复仇尚未结束。"
 
 ####################################
 # Origins 
 ####################################
 
-origin_drow_prismatic_refuge:0 "Prismatic Refuge"
-origin_drow_prismatic_refuge_desc:0 "§RWARNING: Blocks all Ascension Paths except for ['concept_psionic_ascension'].§!\n\nFleeing from an §REldritch Evil§!, the ark carrying the remnants of a fallen empire miraculously happened upon a paradise - the only star in the galaxy that offers shelter from $eos_galtaereth_her_color$ pursuit. Having recovered their strength and numbers enough to dream of tomorrow once more, the survivors turn their attention to the stars with hope reignited."
-origin_tooltip_drow_prismatic_refuge_effects:0 "- Story Event Chain: ['concept_eos_anorim_prismatic_refuge_chain']$NEW_LINE$- Custom Star Cluster$NEW_LINE$- $HOME_SYSTEM$$TABBED_NEW_LINE$- Located inside a ['concept_eos_planetary_nebula']$TABBED_NEW_LINE$- Contains an ['concept_eos_hazard_black_hole']$TABBED_NEW_LINE$- Protects from ['concept_eos_dark_tithe']$NEW_LINE$- Starting Ascension Perk:$TABBED_NEW_LINE$- ['concept_eos_ap_mind_over_matter', $ap_mind_over_matter$]"
-origin_tooltip_drow_prismatic_refuge_negative_effects:0 "- Situation: ['concept_eos_dark_tithe']$NEW_LINE$- $SPECIES_TRAITS$ ['concept_eos_anorim_trait_curse']"
+origin_drow_prismatic_refuge:0 "绚丽避难所"
+origin_drow_prismatic_refuge_desc:0 "§R警告：封锁除['concept_psionic_ascension']以外的所有飞升道路。§!\n\n为逃离一个§R邪异的恶物§!，载着陨落帝国遗民的方舟奇迹般地偶然发现了一处乐园——银河中唯一能庇护他们免受$eos_galtaereth_her_color$追猎的恒星。幸存者恢复了元气与人口，终于敢再次梦想明天，怀着重燃的希望将目光投向群星。"
+origin_tooltip_drow_prismatic_refuge_effects:0 "- 剧情事件链：['concept_eos_anorim_prismatic_refuge_chain']$NEW_LINE$- 自定义星团$NEW_LINE$- $HOME_SYSTEM$$TABBED_NEW_LINE$- 位于一片['concept_eos_planetary_nebula']内$TABBED_NEW_LINE$- 包含一个['concept_eos_hazard_black_hole']$TABBED_NEW_LINE$- 可抵御['concept_eos_dark_tithe']$NEW_LINE$- 初始飞升天赋：$TABBED_NEW_LINE$- ['concept_eos_ap_mind_over_matter', $ap_mind_over_matter$]"
+origin_tooltip_drow_prismatic_refuge_negative_effects:0 "- 局势：['concept_eos_dark_tithe']$NEW_LINE$- $SPECIES_TRAITS$ ['concept_eos_anorim_trait_curse']"
 
 ####################################
 # CIVICS
 ####################################
 
-civic_drow_eilistraee:0 "Blessed Beauty"
-civic_drow_eilistraee_desc:0 "This society has a deep-rooted bardic tradition. Much of their history is recorded solely in various forms of art, encompassing everything from elaborate dance performances to profound interactive experiences. To one who seeks meaning in all things, even tragedy and sorrow are but wellsprings of inspiration."
+civic_drow_eilistraee:0 "伊莉斯特恩"
+civic_drow_eilistraee_desc:0 "这个社会有着根深蒂固的吟游传统。他们的许多历史只以各种艺术形式记录下来，从繁复的舞蹈表演到深邃的互动体验无所不包。对于在万物中寻求意义的人来说，即便悲剧与哀伤也不过是灵感的源泉。"
 civic_drow_eilistraee_tooltip_effects:0 ""
 
 ########################
 ###      COUNCIL      ##
 ########################
 
-elven_councilor_eilistraee:0 "Minister of Patronage"
-elven_councilor_eilistraee_desc:0 "The $elven_councilor_eilistraee$ nurtures the development of artistic movements, ensuring that beauty may blossom wherever it sprouts, and that it is appropriately funded."
+elven_councilor_eilistraee:0 "赞助大臣"
+elven_councilor_eilistraee_desc:0 "$elven_councilor_eilistraee$扶持艺术运动的发展，确保美无论在何处萌芽都能绽放，并获得应有的资助。"
 
 ####################################
 # Diplomacy
 ####################################
 
-personality_eilistraeean_personality:0 "Orthae d'Aronen"
-personality_eilistraeean_personality_desc:0 "Orthae d'Aronen, Holy Knights in Drowish, believe it is their sacred duty to bring order to the galaxy. Peacefully if possible but by force if necessary. They are known for being extremely loyal once friendship is established."
+personality_eilistraeean_personality:0 "圣骑士团"
+personality_eilistraeean_personality_desc:0 "Orthae d'Aronen，卓尔语中的“神圣骑士”，认为为银河带来秩序是自己的神圣职责——能和平便和平，必要时动用武力。他们一旦结下友谊便极为忠诚，并以此闻名。"
 
 ####################################
 # Nations 
 ####################################
 
-EMPIRE_DESIGN_drow_civ1:0 "Children of Anoriel"
-EMPIRE_DESIGN_drow_civ1_desc:0 "Tales preserved in mournful songs speak of how the Anorim left their original home to flee a "great evil" - the vengeful deity Galtaereth - once wronged by the Anorim's lost forebears, and bent on exacting vengeance ever since.\nThey were saved by another Goddess - Anoriel - a faint light of hope that illuminated their dark path. By their patron's guidance, or just by sheer luck, the ancient vessel survived a generational journey across the void.\nAt last, they managed to find a refuge - one star the relentess foe could not reach. A safe harbor from which the Children of Anoriel might rebuild their civilization; and perhaps in time, even learn to stand up to a divine curse?§!\n"
+EMPIRE_DESIGN_drow_civ1:0 "阿诺瑞尔之子"
+EMPIRE_DESIGN_drow_civ1_desc:0 "哀歌中保存的传说讲述了阿诺瑞姆如何离开故土，逃离一个“大恶”——复仇之神加尔泰瑞斯。阿诺瑞姆失落的先祖曾亏负于她，她自此一心寻仇。\n另一位女神阿诺瑞尔拯救了他们——那是照亮他们黑暗旅途的一丝希望微光。凭借庇主的指引，抑或只是运气，古老的航船熬过了跨越虚空的世代之旅。\n终于，他们寻得一处避难所——一颗无情仇敌无法触及的恒星。在这安全港湾中，阿诺瑞尔之子或许能重建文明；假以时日，也许还能学会对抗神明的诅咒？§!\n"
 EMPIRE_DESIGN_drow_civ1_nomads_dlc_desc:0 "$EMPIRE_DESIGN_drow_civ1_desc$"
-ELVEN_drow1_empire_adjective: "Anorim"
-ELVEN_drow1_species_name: "Anorim"
-ELVEN_drow1_species_plural: "Anorim"
-ELVEN_drow1_species_adjective: "Anoran"
-ELVEN_drow1_ruler_title: "M'thallar"
-ELVEN_drow1_ruler_title_female: "Ulathtallar"
-ELVEN_drow1_heir_title: "M'thain"
-ELVEN_drow1_heir_title_female: "Yatharil"
-ELVEN_drow1_ruler_name: "Aundae Arwel"
+ELVEN_drow1_empire_adjective: "阿诺瑞姆"
+ELVEN_drow1_species_name: "阿诺瑞姆"
+ELVEN_drow1_species_plural: "阿诺瑞姆"
+ELVEN_drow1_species_adjective: "阿诺兰"
+ELVEN_drow1_ruler_title: "姆萨拉尔"
+ELVEN_drow1_ruler_title_female: "乌拉斯塔拉尔"
+ELVEN_drow1_heir_title: "姆赛因"
+ELVEN_drow1_heir_title_female: "亚萨里尔"
+ELVEN_drow1_ruler_name: "昂代·阿尔威尔"
 ELVEN_drow1_homeworld_name: "$drow_system_eilistraee_planet_sokoya_name$"
-ELVEN_drow1_arkship_name: "Che'el K'rezust"
+ELVEN_drow1_arkship_name: "切埃尔·克雷祖斯特"
 ELVEN_drow1_home_system_name: "$drow_system_eilistraee_initializer_name$"
 
 ####################
@@ -73,385 +73,385 @@ ELVEN_drow1_home_system_name: "$drow_system_eilistraee_initializer_name$"
 ####################
 
 # Home Systems
-drow_system_eilistraee_initializer_name: "Tindómerel"
-drow_system_eilistraee_planet_tindomerel_name: "Tindómerel"
+drow_system_eilistraee_initializer_name: "廷多梅瑞尔"
+drow_system_eilistraee_planet_tindomerel_name: "廷多梅瑞尔"
 drow_system_eilistraee_planet_anoriel_name: "$eos_anoriel_alias$"
-drow_system_eilistraee_planet_gehenna_name: "Gehenna"
-drow_system_eilistraee_planet_ssussun_name: "Ssussun"
-drow_system_eilistraee_planet_olath_name: "Olath"
-drow_system_eilistraee_planet_mystra_name: "Mystra"
-drow_system_eilistraee_planet_nirvana_name: "Nirvana"
-drow_system_eilistraee_planet_araushnee_name: "Araushnee"
-drow_system_eilistraee_planet_dalharuk_name: "Dalharuk"
-drow_system_eilistraee_planet_dalharil_name: "Dalharil"
-drow_system_eilistraee_planet_sokoya_name: "Sokoya"
-drow_system_eilistraee_planet_corellon_name: "Corellon"
-drow_system_eilistraee_planet_faenya_name: "Faenya"
-drow_system_eilistraee_planet_celanil_name: "Celanil"
-drow_system_eilistraee_planet_sehanine_name: "Sehanine"
+drow_system_eilistraee_planet_gehenna_name: "欣嫩谷"
+drow_system_eilistraee_planet_ssussun_name: "苏森"
+drow_system_eilistraee_planet_olath_name: "欧拉斯"
+drow_system_eilistraee_planet_mystra_name: "密丝特拉"
+drow_system_eilistraee_planet_nirvana_name: "涅槃"
+drow_system_eilistraee_planet_araushnee_name: "阿劳什涅"
+drow_system_eilistraee_planet_dalharuk_name: "达尔哈鲁克"
+drow_system_eilistraee_planet_dalharil_name: "达尔哈里尔"
+drow_system_eilistraee_planet_sokoya_name: "索科亚"
+drow_system_eilistraee_planet_corellon_name: "科瑞隆"
+drow_system_eilistraee_planet_faenya_name: "法恩雅"
+drow_system_eilistraee_planet_celanil_name: "瑟拉尼尔"
+drow_system_eilistraee_planet_sehanine_name: "瑟哈妮"
 
 # Evergloom Systems
-eilistraee_event1_01_initializer_name: "Ruinous Release"
-eilistraee_event1_02_initializer_name: "Sinking Solitude"
-eilistraee_event1_03_initializer_name: "Harrowing Hope"
-eilistraee_event1_04_initializer_name: "Withering Wrath"
-eilistraee_event1_05_initializer_name: "Torturous Truth"
+eilistraee_event1_01_initializer_name: "毁灭性的释放"
+eilistraee_event1_02_initializer_name: "沉沦的孤寂"
+eilistraee_event1_03_initializer_name: "惨痛的希望"
+eilistraee_event1_04_initializer_name: "凋零之怒"
+eilistraee_event1_05_initializer_name: "折磨人的真相"
 
-eilistraee_event1_planet_cil_mawr_name: "Cil Mawr"
-eilistraee_event1_planet_ayercar_name: "Ayercár"
-eilistraee_event1_planet_ayerhon_name: "Ayerhón"
-eilistraee_event1_planet_ayerma_name: "Ayermá"
-eilistraee_event1_planet_menelondo_tol_name: "Menelondo Tol"
-eilistraee_event1_planet_menelondo_izanari_name: "Menelondo Izanari"
-eilistraee_event1_planet_bvecko_name: "B'vecko"
-eilistraee_event1_planet_saramorna_name: "Sáramorna"
-eilistraee_event1_planet_lisseninque_name: "Lissëninquë"
-eilistraee_event1_planet_elgcahlir_name: "Elg'cahlir"
-eilistraee_event1_planet_myrxle_name: "Myrxle"
-eilistraee_event1_planet_naeroth_name: "Na'eroth"
-eilistraee_event1_planet_hiran_name: "Hiran"
-eilistraee_event1_planet_hunnaurmine_name: "Hûnnaur-minë"
-eilistraee_event1_planet_hunnauratta_name: "Hûnnaur-atta"
-eilistraee_event1_planet_quaco_name: "Quáco"
-eilistraee_event1_planet_doghiona_name: "Doghiona"
-eilistraee_event1_planet_draversa_name: "Draversa"
-eilistraee_event1_planet_toron_name: "Toron"
-eilistraee_event1_planet_dolmedri_name: "Dol'medri"
-eilistraee_event1_planet_ilharfir_name: "Ilharfir"
-eilistraee_event1_planet_drathinthuul_name: "Drath'inthuul"
-eilistraee_event1_planet_drathdrejan_name: "Drath'drejan"
-eilistraee_event1_planet_menelhelce_yasi_name: "Menelhelcë Yasi"
-eilistraee_event1_planet_menelhelce_drayda_name: "Menelhelcë Drayda"
-eilistraee_event1_planet_menelhelce_larou_name: "Menelhelcë Larou"
-eilistraee_event1_planet_slyndar_name: "Slyndar"
-eilistraee_event1_planet_draxilar_name: "Draxilar"
-eilistraee_event1_planet_meoiavale_name: "Meoiavale"
-eilistraee_event1_planet_inthurosa_name: "Inthurosa"
-eilistraee_event1_planet_renoriden_name: "Renoriden"
-eilistraee_event1_planet_inloifrey_name: "In'loifrey"
-eilistraee_event1_planet_yhalhar_name: "Yh'alhar"
-eilistraee_event1_planet_menelondo_yica_name: "Menelondo Yica"
-eilistraee_event1_planet_menelondo_drai_name: "Menelondo Drai"
-eilistraee_event1_planet_menelondo_larya_name: "Menelondo Larya"
-eilistraee_event1_planet_menelondo_queni_name: "Menelondo Queni"
+eilistraee_event1_planet_cil_mawr_name: "奇尔·毛尔"
+eilistraee_event1_planet_ayercar_name: "阿耶卡尔"
+eilistraee_event1_planet_ayerhon_name: "阿耶尔宏"
+eilistraee_event1_planet_ayerma_name: "阿耶尔玛"
+eilistraee_event1_planet_menelondo_tol_name: "梅内隆多·托尔"
+eilistraee_event1_planet_menelondo_izanari_name: "梅内隆多·伊扎纳瑞"
+eilistraee_event1_planet_bvecko_name: "布维科"
+eilistraee_event1_planet_saramorna_name: "萨拉莫纳"
+eilistraee_event1_planet_lisseninque_name: "利瑟宁奎"
+eilistraee_event1_planet_elgcahlir_name: "埃尔格卡利尔"
+eilistraee_event1_planet_myrxle_name: "米尔克斯勒"
+eilistraee_event1_planet_naeroth_name: "纳埃罗斯"
+eilistraee_event1_planet_hiran_name: "希兰"
+eilistraee_event1_planet_hunnaurmine_name: "胡恩瑙尔一号"
+eilistraee_event1_planet_hunnauratta_name: "胡恩瑙尔二号"
+eilistraee_event1_planet_quaco_name: "夸科"
+eilistraee_event1_planet_doghiona_name: "多吉欧纳"
+eilistraee_event1_planet_draversa_name: "德拉维尔萨"
+eilistraee_event1_planet_toron_name: "托隆"
+eilistraee_event1_planet_dolmedri_name: "多尔梅德瑞"
+eilistraee_event1_planet_ilharfir_name: "伊尔哈菲尔"
+eilistraee_event1_planet_drathinthuul_name: "德拉斯因图尔"
+eilistraee_event1_planet_drathdrejan_name: "德拉斯德雷詹"
+eilistraee_event1_planet_menelhelce_yasi_name: "梅内尔赫尔凯·亚西"
+eilistraee_event1_planet_menelhelce_drayda_name: "梅内尔赫尔凯·德雷达"
+eilistraee_event1_planet_menelhelce_larou_name: "梅内尔赫尔凯·拉罗"
+eilistraee_event1_planet_slyndar_name: "斯林达尔"
+eilistraee_event1_planet_draxilar_name: "德拉西拉尔"
+eilistraee_event1_planet_meoiavale_name: "梅欧亚瓦尔"
+eilistraee_event1_planet_inthurosa_name: "因图罗萨"
+eilistraee_event1_planet_renoriden_name: "雷诺瑞登"
+eilistraee_event1_planet_inloifrey_name: "因洛伊弗雷"
+eilistraee_event1_planet_yhalhar_name: "伊哈尔哈尔"
+eilistraee_event1_planet_menelondo_yica_name: "梅内隆多·伊卡"
+eilistraee_event1_planet_menelondo_drai_name: "梅内隆多·德莱"
+eilistraee_event1_planet_menelondo_larya_name: "梅内隆多·拉尔亚"
+eilistraee_event1_planet_menelondo_queni_name: "梅内隆多·昆尼"
 eilistraee_event1_planet_galtaereth_name: "$eos_galtaereth_alias$"
-eilistraee_event1_planet_zhalora_name: "Zha'lora"
-eilistraee_event1_planet_kzarrak_name: "K'zarrak"
-eilistraee_event1_planet_aerthor_name: "Aerthor"
-eilistraee_event1_planet_gwedach_name: "Gwedach"
-eilistraee_event1_planet_eithauron_name: "Eithauron"
-eilistraee_event1_planet_xildras_name: "Xil'dras"
+eilistraee_event1_planet_zhalora_name: "扎洛拉"
+eilistraee_event1_planet_kzarrak_name: "克扎拉克"
+eilistraee_event1_planet_aerthor_name: "艾尔索尔"
+eilistraee_event1_planet_gwedach_name: "格威达赫"
+eilistraee_event1_planet_eithauron_name: "艾萨乌隆"
+eilistraee_event1_planet_xildras_name: "希尔德拉斯"
 
 ####################################
 # Event Lore Lexicon
 ####################################
 
 # Anoriel
-eos_anoriel: "Coronal Daughter"
+eos_anoriel: "冕之女"
 eos_anoriel_color: "§G$eos_anoriel$§!"
-eos_anoriel_alias: "Anoriel"
+eos_anoriel_alias: "阿诺瑞尔"
 eos_anoriel_alias_color: "§G$eos_anoriel_alias$§!"
-eos_anoriel_she: "SHE"
+eos_anoriel_she: "她"
 eos_anoriel_she_color: "§G$eos_anoriel_she$§!"
-eos_anoriel_her: "HER"
+eos_anoriel_her: "她"
 eos_anoriel_her_color: "§G$eos_anoriel_her$§!"
-eos_anoriel_desc: "Fall into the burning gaze and be cradled by loving darkness."
+eos_anoriel_desc: "坠入灼灼的凝视，任由慈爱的黑暗将你拥抱。"
 
 # Galtaereth
-eos_galtaereth: "Abyssal Silkspinner"
+eos_galtaereth: "深渊织丝者"
 eos_galtaereth_color: "§R$eos_galtaereth$§!"
-eos_galtaereth_alias: "Galtaereth"
+eos_galtaereth_alias: "加尔泰瑞斯"
 eos_galtaereth_alias_color: "§R$eos_galtaereth_alias$§!"
-eos_galtaereth_she: "SHE"
+eos_galtaereth_she: "她"
 eos_galtaereth_she_color: "§R$eos_galtaereth_she$§!"
-eos_galtaereth_her: "HER"
+eos_galtaereth_her: "她"
 eos_galtaereth_her_color: "§R$eos_galtaereth_her$§!"
-eos_galtaereth_desc: "Silken shadows weave desire across endless oblivion."
+eos_galtaereth_desc: "丝般暗影在无尽的湮灭中编织着欲望。"
 
 # Aspects
-eos_evergloom: "Evergloom"
-eos_evergleam: "Evergleam"
+eos_evergloom: "永暮"
+eos_evergleam: "永辉"
 
 # The Old Empire
-eos_evergloom_empire: "Vel'zhaun Drath'xorl" # Hidden, Ancient, Dominion, Stars
-eos_evergloom_empire_alias: "The Eternal Dominion"
+eos_evergloom_empire: "维尔曹恩·德拉斯索尔" # Hidden, Ancient, Dominion, Stars
+eos_evergloom_empire_alias: "永恒自治领"
 
-eos_evergloom_ruler: "Valsharess"
-eos_evergloom_ruler_alias: "The Supreme Matriarch"
+eos_evergloom_ruler: "瓦纱瑞丝"
+eos_evergloom_ruler_alias: "至高主母"
 
 # The Old Empire's Imperial Guard
-eos_evergloom_empire_guard: "Kar'thal Ryn'rae" # Guardian, Shield, Heart, Throne
-eos_evergloom_empire_guard_alias: "The Throne's Aegis"
+eos_evergloom_empire_guard: "卡尔萨尔·瑞恩雷" # Guardian, Shield, Heart, Throne
+eos_evergloom_empire_guard_alias: "王座神盾"
 
-eos_evergloom_empire_titan: "Vhur'zhaun" # Unknowable, Ancient
-eos_evergloom_empire_titan_alias: "The Unknowable Ancient"
-eos_evergloom_empire_battlecruiser: "Thal'drath" # Shield, Dominion
-eos_evergloom_empire_battlecruiser_alias: "The Imperious Bastion"
-eos_evergloom_empire_escort: "Ssin'vel" # Hunter, Hidden
-eos_evergloom_empire_escort: "The Hidden Fang"
+eos_evergloom_empire_titan: "乌尔曹恩" # Unknowable, Ancient
+eos_evergloom_empire_titan_alias: "不可知的远古者"
+eos_evergloom_empire_battlecruiser: "萨尔德拉斯" # Shield, Dominion
+eos_evergloom_empire_battlecruiser_alias: "威严壁垒"
+eos_evergloom_empire_escort: "隐秘毒牙" # Hunter, Hidden
+eos_evergloom_empire_escort: "隐秘毒牙"
 
 ##############
 ### EVENTS ###
 ##############
 
-START_SCREEN_PRISMATIC_REFUGE:0 "'Not all who embark on a journey shall greet its final harbor.\nNot all who reach the final harbor shall see the journey's end.'\n\nFor generations, these words - a promise and a warning - were being passed from one generation to the next, as they dreamt of the day the §H$ELVEN_drow1_arkship_name$§! finally touched down upon the surface of a world bathed in prismatic briliance; never again to drift from star to star in fear of the encroaching darkness.\n\nThough we have achieved the promise, the warning is not to be forgotten: we remain mortal, and $eos_galtaereth_she_color$ who rendered us so shall claim us when $eos_anoriel_she_color$ who shelters us can do so no longer.\n\nThis journey must not end on another's terms."
-START_SCREEN_PRISMATIC_REFUGE_NOMAD:0 "'Not all who embark on a journey shall greet its final harbor.\nNot all who reach the final harbor shall see the journey's end.'\n\nFor generations, these words - a promise and a warning - were being passed from one generation to the next, as they dreamt of the day the §H[Capital.GetName]§! could hide underneath a lighthouse of prismatic briliance; a spectral cloak the encroaching darkness could not penetrate.\n\nThough we have achieved the promise, the warning is not to be forgotten: we remain mortal, and $eos_galtaereth_she_color$ who rendered us so shall claim us when $eos_anoriel_she_color$ who shelters us can do so no longer.\n\nThis journey must not end on another's terms."
+START_SCREEN_PRISMATIC_REFUGE:0 "“踏上旅途者，未必都能抵达终点的港湾。\n抵达终点港湾者，未必都能看到旅程的尽头。”\n\n世世代代，这段话——既是承诺也是警告——口口相传，人们梦想着有朝一日§H$ELVEN_drow1_arkship_name$§!终将降落在一个沐浴着绮丽光辉的世界上，再也不必因畏惧步步紧逼的黑暗而在群星间漂泊。\n\n承诺虽已实现，警告却不可忘记：我们依然终有一死，当庇护我们的$eos_anoriel_she_color$再也无力庇护时，令我们沦为凡人的$eos_galtaereth_she_color$便会前来索取我们。\n\n这段旅程绝不能以他人定下的方式终结。"
+START_SCREEN_PRISMATIC_REFUGE_NOMAD:0 "“踏上旅途者，未必都能抵达终点的港湾。\n抵达终点港湾者，未必都能看到旅程的尽头。”\n\n世世代代，这段话——既是承诺也是警告——口口相传，人们梦想着有朝一日§H[Capital.GetName]§!能够隐匿于一座绚丽灯塔之下，披上步步紧逼的黑暗无法穿透的幽光斗篷。\n\n承诺虽已实现，警告却不可忘记：我们依然终有一死，当庇护我们的$eos_anoriel_she_color$再也无力庇护时，令我们沦为凡人的$eos_galtaereth_she_color$便会前来索取我们。\n\n这段旅程绝不能以他人定下的方式终结。"
 
 # Event Chain
-elven_anorim_prismatic_refuge_chain_title:0 "Through the Shattered Glass"
-elven_anorim_prismatic_refuge_chain_desc:0 "'Not all who embark on a journey shall greet its final harbor.\nNot all who reach the final harbor shall see the journey's end.'\n\nWe are all that remains of an ancient empire, built on power and hubris, and brought to ruin by the very same.\nFor millennia, we drifted through the void between stars, pursued by $eos_galtaereth_her_color$ whose divinity our ancestors once tried to usurp, $eos_galtaereth_alias_color$.\nBut at last, we have reached the promised refuge, a star blessed by $eos_anoriel_her_color$ who guides us, $eos_anoriel_alias_color$. It is here that we shall rest, recover, and rebuild. And when the time comes, break free from the chains of an ancient sin we have more than atoned for by now."
+elven_anorim_prismatic_refuge_chain_title:0 "穿越破碎之镜"
+elven_anorim_prismatic_refuge_chain_desc:0 "“踏上旅途者，未必都能抵达终点的港湾。\n抵达终点港湾者，未必都能看到旅程的尽头。”\n\n我们是一个远古帝国仅存的遗民，它建立于权力与傲慢之上，也毁于同样的东西。\n数千年来，我们在群星间的虚空中漂流，被$eos_galtaereth_alias_color$追猎——我们的祖先曾妄图篡夺$eos_galtaereth_her_color$的神性。\n但我们终于抵达了应许的避难所，一颗受到指引我们的$eos_anoriel_alias_color$祝福的恒星。我们将在此休养生息、重建家园。待时机成熟，再挣脱远古原罪的枷锁——我们早已为它付出了远超应付的代价。"
 
-elven_anorim_prismatic_refuge_survive_poi:0 "Survive Dark Tithe"
-elven_anorim_prismatic_refuge_survive_poi_desc:0 "The $eos_galtaereth_color$'s predation comes in tides that we have learned to sense. As the smothering shadow of $eos_galtaereth_her_color$ presence grows imminent, let our people seek shelter within the $eos_anoriel_color$'s prismatic cradle."
-elven_anorim_prismatic_refuge_wormhole_poi:0 "Access the $EOS_EVERGLEAM_WORMHOLE$ Network"
-elven_anorim_prismatic_refuge_wormhole_poi_desc:0 "Within the mirror of recollection, time and space bend around memory, and all three converge. As we recall the paths we have walked, the lightyears between destinations disappear."
+elven_anorim_prismatic_refuge_survive_poi:0 "熬过黑暗什一税"
+elven_anorim_prismatic_refuge_survive_poi_desc:0 "$eos_galtaereth_color$的掠食如潮汐般涨落，我们已学会感知它。当$eos_galtaereth_her_color$那令人窒息的阴影渐渐迫近，就让我们的人民到$eos_anoriel_color$的绚丽摇篮中寻求庇护吧。"
+elven_anorim_prismatic_refuge_wormhole_poi:0 "接入$EOS_EVERGLEAM_WORMHOLE$网络"
+elven_anorim_prismatic_refuge_wormhole_poi_desc:0 "在追忆之镜中，时间与空间围绕记忆弯折，三者交汇为一。当我们回想起走过的道路，目的地之间的光年便随之消失。"
 
-EOS_ANORIM_PRISMATIC_REFUGE_ASCENSION:0 "Master Psionic Traditions"
-EOS_ANORIM_PRISMATIC_REFUGE_ASCENSION_DESC:0 "Though many centuries have gone by since our kind has dared to peer into the Shroud where $eos_galtaereth_she_color$ dwells, if we are to have any hope of standing up to $eos_galtaereth_her_color$, we have no choice but to re-arm ourselves with arcane knowledge."
-EOS_ANORIM_PSIONIC_TRADITIONS_FINISHED:0 "Has all Psionic Traditions"
-EOS_ANORIM_PRISMATIC_REFUGE_EXPLORE_EVERGLOOM:0 "Explore $eos_nebula_evergloom$ Systems"
-EOS_ANORIM_PRISMATIC_REFUGE_EXPLORE_EVERGLOOM_DESC:0 "With our ancient arts restored, we were able to retrace the path of our exile and find §H$eos_nebula_evergloom$§! once more. Be that as it may, however, it is not home that we are returning to; far from it. Beyond this point lies $eos_galtaereth_her_color$ domain, and only nightmares dwell therein.\n\nNonetheless, brave it we must if we are to end the nightmares once and for all."
-EOS_ANORIM_EVERGLOOM_EXPLORATION:0 "Systems Explored"
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_02:0 "Confront the Hostile Contacts"
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_02_DESC:0 "The hostiles in the system are interfering with our sensors. We cannot proceed any deeper into $eos_nebula_evergloom$ until they are dealt with."
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_03:0 "Destroy the Starflayer"
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_03_DESC:0 "The Shroud abomination is disrupting the flow of $eos_evergloom_ripples$ in the region. Wading in would be suicidal until it is banished."
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_04:0 "Bury the Valsharen Kyorl"
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_04_DESC:0 "The ships bearing identifiers of the Imperial Guard appear to be broadcasting communications, but we are detecting no life-signs aboard..."
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_05:0 "Tear down the Web"
-EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_05_DESC:0 "Let the sins of the long-departed no longer bind those yet living."
-EOS_ANORIM_CLEAR_SYSTEM:0 "System Secured"
+EOS_ANORIM_PRISMATIC_REFUGE_ASCENSION:0 "精通灵能传统"
+EOS_ANORIM_PRISMATIC_REFUGE_ASCENSION_DESC:0 "自从我们的族人胆敢窥视$eos_galtaereth_she_color$所栖居的虚境以来，已过去了许多个世纪。但若想有一丝与$eos_galtaereth_her_color$抗衡的希望，我们别无选择，只能重新以奥秘知识武装自己。"
+EOS_ANORIM_PSIONIC_TRADITIONS_FINISHED:0 "拥有全部灵能传统"
+EOS_ANORIM_PRISMATIC_REFUGE_EXPLORE_EVERGLOOM:0 "探索$eos_nebula_evergloom$的星系"
+EOS_ANORIM_PRISMATIC_REFUGE_EXPLORE_EVERGLOOM_DESC:0 "随着古老技艺的复兴，我们得以回溯流亡之路，再次找到了§H$eos_nebula_evergloom$§!。然而我们回到的并不是家园，远非如此。越过此处便是$eos_galtaereth_her_color$的领域，那里只栖居着梦魇。\n\n尽管如此，若要彻底终结梦魇，我们就必须勇敢面对。"
+EOS_ANORIM_EVERGLOOM_EXPLORATION:0 "已探索的星系"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_02:0 "对抗敌对目标"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_02_DESC:0 "星系中的敌对势力正在干扰我们的传感器。在解决它们之前，我们无法继续深入$eos_nebula_evergloom$。"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_03:0 "摧毁剥星者"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_03_DESC:0 "虚境憎恶正在扰乱该区域$eos_evergloom_ripples$的流动。在它被放逐之前贸然涉足无异于自杀。"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_04:0 "埋葬瓦尔沙伦·基奥尔"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_04_DESC:0 "带有帝国卫队识别码的舰船似乎正在广播通讯，但我们没有探测到舰上有任何生命迹象……"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_05:0 "撕碎蛛网"
+EOS_ANORIM_PRISMATIC_REFUGE_CLEAR_EVERGLOOM_05_DESC:0 "让逝者久远的罪孽不再束缚生者。"
+EOS_ANORIM_CLEAR_SYSTEM:0 "星系已肃清"
 
-EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_RIPPLES_PROJECT: "Attune Subspace Navigation"
-EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_RIPPLES_PROJECT_DESC: "Hyperdrive alone is not enough to navigate $eos_nebula_evergloom$. In order to traverse the treacherous Shroud-steeped nebula, we must observe its currents and wait for favorable tides."
-EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_04_GATE_PROJECT: "Complete the Recollection"
-EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_04_GATE_PROJECT_DESC: "Though none who had set out from here remain among us, their memory continues to live on. They dreamed of a future too far away to reach, and when they could dream no longer, that dream passed on to us.\n\nAs we now grasp the tomorrow they longed for, their past becomes ours, our future becomes theirs, and our dreams at last become one."
-EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_TEAR_PROJECT: "End the Nightmare"
-EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_TEAR_PROJECT_DESC: "What was once broken will never return to its pristine form. But its shape can still be mended. Let all rueful regrets be laid to rest, and may this ruinous reverie come to an end."
+EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_RIPPLES_PROJECT: "调谐亚空间导航"
+EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_RIPPLES_PROJECT_DESC: "单凭超空间引擎不足以在$eos_nebula_evergloom$中航行。要穿越这片浸透虚境的凶险星云，我们必须观察它的涌流，等待有利的潮汐。"
+EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_04_GATE_PROJECT: "完成追忆"
+EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_04_GATE_PROJECT_DESC: "当年从此地启程的人虽已无一留存于世，他们的记忆却依然延续。他们梦想着一个遥不可及的未来，当他们再也无法做梦时，那个梦便传给了我们。\n\n当我们握住他们渴望的明天，他们的过去成为我们的过去，我们的未来成为他们的未来，我们的梦终于合而为一。"
+EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_TEAR_PROJECT: "终结梦魇"
+EOS_ANORIM_PRISMATIC_REFUGE_EVERGLOOM_TEAR_PROJECT_DESC: "破碎之物永远无法恢复原初的模样，但它的形状仍可以弥补。让一切悔恨都得以安息，愿这场毁灭性的幻梦就此终结。"
 
-EOS_LEADER_REQUIREMENT: "Has $COUNT$/$REQUIRED$ fleet(s) in orbit commanded by any leader."
-EOS_NO_HOSTILES_REQUIREMENT: "No imminent danger."
+EOS_LEADER_REQUIREMENT: "有$COUNT$/$REQUIRED$支由任意领袖指挥的舰队在轨道上。"
+EOS_NO_HOSTILES_REQUIREMENT: "没有迫在眉睫的危险。"
 
-elven_anorim_origin_events.101.name:0 "Shattered Glass: Flickering Glimmer"
-elven_anorim_origin_events.101.desc:0 "For generations, we drifted through the §Rall-encompassing darkness§! in search of a §Gdistant shimmer§!.\n\nAt the outset of that journey, no one knew whether the vibrant brilliance we kept dreaming of truly existed, let alone when or where beyond the tenebrous horizon stretching out across infinity, it would be found.\n\nEven so, we were far too familiar with the death that lurked in the shadows. No matter how daunting the seemingly aimless search was, the pursuer on our heels was a far worse trial to confront.\nWith certain doom standing as the sole alternative, eventually faith became all we needed to push onwards.\n\nBut though none alive remember the mythical beginning of this odyssey, our refusal to forget its destination may have rewarded us at long last. Many are still too shaken to trust their eyes, yet... their hearts cannot deny the reignited spark of hope.\nWe have found the promised land, and with it, a monumental test of faith... For as the impending storm grows closer, we have chosen to stand our ground and face whatever comes.\n\nHere, all illusions shall shatter and lay the truth bare: is this but §Ran alluring flame for a flock of doomed moths§!, or..."
-elven_anorim_origin_events.101.a:0 "§G...a safe harbor that we can always return to?§!"
-elven_anorim_origin_events.101.b:0 "§G...an oasis that will nurture us henceforth?§!"
+elven_anorim_origin_events.101.name:0 "破碎之镜：摇曳微光"
+elven_anorim_origin_events.101.desc:0 "世世代代，我们在§R吞没一切的黑暗§!中漂流，寻找着§G远方的一点微光§!。\n\n旅途之初，没有人知道我们魂牵梦萦的那片绚烂光辉是否真的存在，更不知道它会在无垠阴暗地平线外的何时何处被找到。\n\n即便如此，我们对潜伏在阴影中的死亡太过熟悉。无论这看似漫无目的的搜寻多么令人生畏，身后的追猎者都是远比它可怕的考验。\n既然唯一的另一条路是必然的灭亡，最终，信念便成了我们继续前行所需的全部。\n\n虽然在世之人无一记得这场史诗远行那神话般的开端，但我们对终点的念念不忘或许终于得到了回报。许多人仍惊魂未定、不敢相信自己的眼睛，可是……他们的心无法否认那重燃的希望之火。\n我们找到了应许之地，随之而来的还有一场宏大的信念考验……当风暴步步逼近，我们选择坚守阵地，直面即将到来的一切。\n\n在这里，一切幻象都将破碎，真相将赤裸呈现：这究竟只是§R引诱注定灭亡的飞蛾群的迷人火焰§!，还是说……"
+elven_anorim_origin_events.101.a:0 "§G……一座我们永远可以归来的安全港湾？§!"
+elven_anorim_origin_events.101.b:0 "§G……一片从此滋养我们的绿洲？§!"
 
-elven_anorim_origin_events.102.name:0 "Shattered Glass: Fading Sheen"
-elven_anorim_origin_events.102.desc:0 "The screams have subsided and silence reigns...\n\nAs every other time, the $eos_galtaereth_color$ descended from $eos_galtaereth_her_color$ Enshrouded domain and raked stygian claws across the silken web, harvesting all the prey entrapped within...\n\nYet... grim silver lining though it may be, the harvest stopped abruptly this time; as if something distracted or perhaps repelled $eos_galtaereth_her_color$?\n\nEven many of those who had found themselves outside of [anorim_star.GetName]'s immediate protection largely escaped alive, though not unscathed. Still... as the surviving [root.GetName] let out a collective sigh of relief that broke the lingering silence, the ember of hope we had carried for so long has at last sparked a flame!\n\nThe $eos_anoriel_color$'s promise was no mere bedtime story spun by our ancestors to stave off despair. We have beheld $eos_anoriel_her_color$ beauty and found salvation in its blinding radiance.\n\nAnd perhaps... that should be enough.\nPerhaps after millennia of holding onto a single thread of fate, we have already found all the salvation we could possibly have hoped for.\nAnd perhaps to ask for more would be no different from the greed that paved our forebears' path unto downfall...\n\nPerhaps... But these are questions best pondered with better clarity. For now, we shall allow our people to celebrate and mourn as they see fit."
-elven_anorim_origin_events.102.a:0 "The future is yet to come, but the present cannot wait."
-elven_anorim_origin_events.102.b:0 "The future is yet to come, but the present cannot wait."
+elven_anorim_origin_events.102.name:0 "破碎之镜：黯淡光华"
+elven_anorim_origin_events.102.desc:0 "尖叫声已经平息，万籁俱寂……\n\n一如往常，$eos_galtaereth_color$从$eos_galtaereth_her_color$的帷幕领域降临，用冥府般的利爪扫过丝网，收割其中缠住的一切猎物……\n\n然而……虽说只是残酷中的一丝慰藉，这次收割戛然而止，仿佛有什么分散了$eos_galtaereth_her_color$的注意，或许是击退了$eos_galtaereth_her_color$？\n\n就连许多身处[anorim_star.GetName]直接庇护之外的人也大多活着逃脱了，虽然并非毫发无伤。尽管如此……当幸存的[root.GetName]长舒一口气、打破了久久的沉默，我们怀抱已久的希望余烬终于燃起了火焰！\n\n$eos_anoriel_color$的承诺并非祖先为抵御绝望而编织的睡前故事。我们亲眼见到了$eos_anoriel_her_color$的美丽，在那炫目的光芒中得到了救赎。\n\n也许……这就足够了。\n也许紧握那一线命运数千年之后，我们已经找到了所能期盼的全部救赎。\n也许再要求更多，便与将先辈推向毁灭的贪婪别无二致……\n\n也许吧……但这些问题最好待心智清明时再思量。眼下，就让我们的人民按自己的方式欢庆与哀悼吧。"
+elven_anorim_origin_events.102.a:0 "未来尚未到来，但当下不容等待。"
+elven_anorim_origin_events.102.b:0 "未来尚未到来，但当下不容等待。"
 
-elven_anorim_origin_events.103.name:0 "Shattered Glass: Clouded Reflection"
-elven_anorim_origin_events.103.desc:0 "$eos_anoriel_she_color$ spoke to us.\n\nNot in words or even visions. Unlike the constant smothering menace of $eos_galtaereth_alias_color$, $eos_anoriel_alias_color$'s presence remains a faint, yet comforting, warmth which we can only experience in a reverie.\nNevertheless, for the first time since escaping our forsaken motherland, that sensation has... expressed something new; more intense, more profound than before.\n\nAlas, it it not for the lack of means that we cannot decipher the meaning of those dreams, but for... fear.\n\nMournful songs passed down to us, lament the many graces our once-proud kind has lost. Two among them, eternal life and the ease with which we once bent the Shroud to our will, are the ones we miss most dearly. One was ripped away from us by $eos_galtaereth_her_color$ hand, and the other... we shed of our own accord.\nCutting ourselves off from the Shroud allowed us to escape $eos_galtaereth_color$'s notice for long enough to slip out of her domain. But at the same time, we lost the ability to commune with $eos_anoriel_color$ as well...\n\nThe fact that $eos_anoriel_she_color$ speaks to us once more, but we remain deaf, is beginning to feel more painful than $eos_galtaereth_alias_color$'s curse of mortality.\nThough it may be a disquieting question to ask ourselves, ask it we must: can §Glonging for warmth§! overcome §Rfear of the cold§!?"
-elven_anorim_origin_events.103.a:0 "Is incompleteness truly preferable to nihility?"
-elven_anorim_origin_events.103.b:0 "Is incompleteness truly preferable to nihility?"
+elven_anorim_origin_events.103.name:0 "破碎之镜：朦胧倒影"
+elven_anorim_origin_events.103.desc:0 "$eos_anoriel_she_color$对我们说话了。\n\n不是用言语，甚至不是用幻象。与$eos_galtaereth_alias_color$那无休止的窒息威胁不同，$eos_anoriel_alias_color$的存在始终是一丝微弱却令人安心的暖意，只有在冥想幻梦中才能体会。\n然而，自我们逃离被遗弃的故土以来，这种感觉第一次……表达了某种新的东西，比以往更强烈、更深沉。\n\n可惜，我们无法解读这些梦境的含义，并非缺少手段，而是因为……恐惧。\n\n流传至今的哀歌悼念着我们这个曾经骄傲的种族失去的诸多恩赐。其中两样——永恒的生命，以及昔日驱使虚境随心所欲的能力——是我们最为怀念的。一样被$eos_galtaereth_her_color$亲手夺走，另一样……是我们主动舍弃的。\n切断与虚境的联系，让我们得以长时间避开$eos_galtaereth_color$的注意，溜出她的领域。但与此同时，我们也失去了与$eos_anoriel_color$交流的能力……\n\n$eos_anoriel_she_color$再次对我们说话，而我们却依然充耳不闻——这开始比$eos_galtaereth_alias_color$施下的死亡诅咒更令人痛苦。\n这或许是个令人不安的自问，但我们必须问：§G对温暖的渴望§!能否战胜§R对寒冷的恐惧§!？"
+elven_anorim_origin_events.103.a:0 "残缺真的胜过虚无吗？"
+elven_anorim_origin_events.103.b:0 "残缺真的胜过虚无吗？"
 
-elven_anorim_origin_events.201.name:0 "Shattered Glass: Creeping Gloom"
-elven_anorim_origin_events.201.desc:0 "As expected, ever since we started the process of retracing our path to the Shroud, $eos_galtaereth_alias_color$'s shadow has grown deeper and heavier upon our souls.\n\nThis time, however, [root.GetSpeciesNamePlural] do not wade into the turbulent depths unprepared, alone or afraid. $eos_anoriel_alias_color$ has sensed our longing and responded with warmth. For the first time in generations, we need not guess at $eos_anoriel_her_color$ intent, need not wonder at $eos_anoriel_her_color$ actions, need not question $eos_anoriel_her_color$ love.\n\nBecause now we understand. Because now we remember.\n\nThough the memories were not made by us, they belong to us, and as we peer deeply into the prism of rememberance, the truth becomes clear as crystal: §Ghope§! is not §Rgreed§!, §Glove§! is not §Rhunger§!, and §Ggrief§! is not §Remptiness§!.\n\nEver fleeing, yet never moving forward; we have been anchored by fear for long enough.\nThrough the long exile, we survived. By reaching shelter, we found the strength to rebuild. And now, we have crossed the point of no return, leaving no question as to the next horizon ahead: the path to our freedom leads back to where we lost it.\nWhere the original sin was conceived.\nWhere divine blood was spilled.\nWhere the open wound continues to fester to this day, bleeding malice over the stars.\n\n§H$eos_nebula_evergloom$§!."
-elven_anorim_origin_events.201.a:0 "Concealing scars will not undo the wounds underneath."
-elven_anorim_origin_events.201.b:0 "Concealing scars will not undo the wounds underneath."
+elven_anorim_origin_events.201.name:0 "破碎之镜：蔓延阴霾"
+elven_anorim_origin_events.201.desc:0 "不出所料，自从我们开始回溯通往虚境的道路，$eos_galtaereth_alias_color$的阴影便愈发深沉地压在我们的灵魂上。\n\n但这一次，[root.GetSpeciesNamePlural]并非毫无准备、孤身一人或满怀恐惧地涉入汹涌深渊。$eos_anoriel_alias_color$感知到了我们的渴望，报以温暖。数代以来第一次，我们无需再猜测$eos_anoriel_her_color$的意图，无需再揣度$eos_anoriel_her_color$的行为，无需再质疑$eos_anoriel_her_color$的爱。\n\n因为现在我们明白了。因为现在我们记起来了。\n\n这些记忆虽非我们亲历，却属于我们。当我们深深凝视追忆之棱镜，真相变得水晶般清澈：§G希望§!不是§R贪婪§!，§G爱§!不是§R饥渴§!，§G悲伤§!不是§R空虚§!。\n\n一直在逃亡，却从未前进；我们被恐惧锚定得太久了。\n漫长的流亡中，我们活了下来。抵达庇护所后，我们找到了重建的力量。如今我们已越过不归点，下一个目标毫无疑问：通往自由的道路，要回到我们失去自由的地方。\n那里，原罪被种下。\n那里，神血被倾洒。\n那里，未愈的伤口至今仍在溃烂，向群星流淌着恶意。\n\n§H$eos_nebula_evergloom$§!。"
+elven_anorim_origin_events.201.a:0 "掩盖伤疤无法抚平其下的创伤。"
+elven_anorim_origin_events.201.b:0 "掩盖伤疤无法抚平其下的创伤。"
 
-elven_anorim_origin_events.202.name:0 "Shattered Glass: Deepening Penumbra"
-elven_anorim_origin_events.202.desc:0 "It had taken us many centuries to reach the safe harbor of [anorim_star.GetName]; a path of twisted turns, gruelling challenges and countless dangers that had brought us to the brink of extinction time and time again.\n\nEvery step of that soujourn was recorded in the databanks of our ancient arkship, maintained meticulously by generations of lost wanderers.\nBut retracing that millennia-long route is not how we shall return to where it started.\nBesides coordinates and star charts, [root.GetName]'s path of exile lives on through tales, carried by songs, dancing across screens, etched upon canvas; the perfect evocation of the struggle that defied mortal fate.\n\nWith the $eos_anoriel_color$'s guidance, we will gaze into the Prism and... remember all that we have never seen before. And as we remember, see it we shall for the first time."
-elven_anorim_origin_events.202.a:0 "In memories, years and lightyears alike mean naught."
-elven_anorim_origin_events.202.b:0 "In memories, years and lightyears alike mean naught."
+elven_anorim_origin_events.202.name:0 "破碎之镜：加深的半影"
+elven_anorim_origin_events.202.desc:0 "我们花了许多个世纪才抵达[anorim_star.GetName]这座安全港湾；一路曲折迂回、挑战艰巨、危机四伏，一次又一次将我们推到灭绝边缘。\n\n那段旅程的每一步都记录在我们古老方舟的数据库中，由一代代迷途的流浪者精心维护。\n但要回到起点，靠的并不是回溯那条数千年的航线。\n除了坐标与星图，[root.GetName]的流亡之路还活在传说里，由歌声传唱，在屏幕上舞动，铭刻于画布之上——那场违抗凡人宿命之抗争的完美再现。\n\n在$eos_anoriel_color$的指引下，我们将凝视棱镜，然后……记起我们从未见过的一切。随着记起，我们将第一次亲眼看见它。"
+elven_anorim_origin_events.202.a:0 "在记忆中，年与光年都不再有意义。"
+elven_anorim_origin_events.202.b:0 "在记忆中，年与光年都不再有意义。"
 
-elven_anorim_origin_events.203.name:0 "Shattered Glass: Encroaching Shade"
-elven_anorim_origin_events.203.desc:0 "The moment the crew of [eos_evergloom_exploration_ship.GetName] awoke from the reverie of the Evergleam Prism, the sight that greeted them was one of desolation steeped in solace. It was perhaps inevitable that we should begin our retrospection here.\n\nPoets have prominently enshrined this star in legends as §H[anorim_evergloom_cluster_01.GetName]§!. Tradition has it that this was where our ancestors shed their connection to the Shroud in a desperate gambit to evade $eos_galtaereth_alias_color$'s attention for but one moment; painfully brief, yet long enough to break free from $eos_galtaereth_her_color$ cocoon.\nSo began their grand voyage amidst a boundless void with no end in sight.\n\nThough seeing it with our own eyes brings a sense of nostalgia that we wish we could share with those who had been here before, we must not forget §H$eos_nebula_evergloom$§! is not a place to carefreely sight-see. From what we know, even before becoming $eos_galtaereth_her_color$ playground, it was akin to a raging sea, where even islands offered little more than the illusion of solid ground.\n\nBefore we proceed deeper into this space, we must first learn to navigate it as the old empire once did. To that end, let us breach the Shroud here and observe the patterns of the waves rippling throughout. Only when the tides are low, and our destination is clear in sight, shall we wade into subspace.\n\nUntil then, not even for a moment can we let our guard down. Whatever nightmares now prowl this realm may be even worse than those that predated §H$eos_evergloom_empire_alias$§!'s fall."
-elven_anorim_origin_events.203.a:0 "$eos_galtaereth_her_color$ presence here is smothering."
-elven_anorim_origin_events.203.b:0 "$eos_galtaereth_her_color$ presence here is smothering."
+elven_anorim_origin_events.203.name:0 "破碎之镜：侵袭暗影"
+elven_anorim_origin_events.203.desc:0 "当[eos_evergloom_exploration_ship.GetName]的船员从永辉棱镜的幻梦中醒来，迎接他们的是一幅浸染着慰藉的荒凉景象。我们的回溯从这里开始，或许是必然。\n\n诗人们在传说中郑重地铭记着这颗恒星：§H[anorim_evergloom_cluster_01.GetName]§!。相传我们的祖先正是在此切断了与虚境的联系，孤注一掷地躲开$eos_galtaereth_alias_color$的注意哪怕一瞬——短暂得令人痛心，却足以挣脱$eos_galtaereth_her_color$的茧。\n他们就此在无尽无涯的虚空中踏上了伟大的航程。\n\n亲眼见到它，一股乡愁油然而生，真希望能与曾在此地的先人分享；但我们绝不能忘记，§H$eos_nebula_evergloom$§!不是可以悠然观光之处。据我们所知，早在沦为$eos_galtaereth_her_color$的游乐场之前，它便如同怒海，连其中的岛屿也不过给人脚踏实地的错觉。\n\n在继续深入之前，我们必须先像旧帝国那样学会在此航行。为此，让我们在这里突破虚境，观察四处荡漾的波纹。唯有当潮水退去、目的地清晰可见时，我们才能涉入亚空间。\n\n在那之前，一刻也不能放松警惕。如今在这片领域游荡的梦魇，或许比§H$eos_evergloom_empire_alias$§!覆灭之前的那些更加可怕。"
+elven_anorim_origin_events.203.a:0 "$eos_galtaereth_her_color$的存在在这里令人窒息。"
+elven_anorim_origin_events.203.b:0 "$eos_galtaereth_her_color$的存在在这里令人窒息。"
 
-elven_anorim_origin_events.204.name:0 "Shattered Glass: Swelling Eclipse"
-elven_anorim_origin_events.204.desc:0 "Relief washed over the crew of [eos_evergloom_exploration_ship.GetName] upon arriving safely on the edge of §H[anorim_evergloom_cluster_02.GetName]§!. Though the first exiles may no longer be with us, the wisdom they had passed on has once again guided and protected us on this perilous journey.\n\nAnd it is fitting that we should recall their legacy now, for we have arrived at a place many of them may have once called home, or close enough to one.\n§H$eos_evergloom_empire$§!'s frontier is remembered to have been a deadly and inhospitable place, yet abundant beyond measure and dotted with countless space stations and trade outposts, through which sweat, blood and tears flowed one way, and riches returned the other.\nIt should perhaps be no surprise that many modern [root.GetSpeciesNamePlural] can trace their lineage back to the outcasts, slaves and disillusioned idealists escaping the old empire's core systems to live a harsher yet somehow less cruel life here.\n\nWe were ready to see only ruins and necropoleis upon return, yet even so, nothing could have prepared us for the sheer devastation on display.\nAncient scrap floats about scarred asteroids, husks of decaying metal rest upon the surface of every planet, and not a single world seems alight with civilization's signature glow.\n\nSo then... why is a raging tsunami of incoherent hails and broadcasts flooding our comms?"
-elven_anorim_origin_events.204.a:0 "Be on guard! Something is not addding up..."
-elven_anorim_origin_events.204.b:0 "Be on guard! Something is not addding up..."
+elven_anorim_origin_events.204.name:0 "破碎之镜：盈盛之蚀"
+elven_anorim_origin_events.204.desc:0 "[eos_evergloom_exploration_ship.GetName]的船员安全抵达§H[anorim_evergloom_cluster_02.GetName]§!边缘时，都松了一口气。最初的流亡者虽已不在，他们传下的智慧再次在这段险途上指引并保护了我们。\n\n此时追忆他们的遗产正合适，因为我们来到了他们中许多人或许曾称之为家的地方，至少也相去不远。\n§H$eos_evergloom_empire$§!的边疆在记忆中是个致命而荒凉之地，却又丰饶无比，星罗棋布着无数空间站与贸易前哨，血汗与泪水经由它们流向一方，财富则流回另一方。\n因此，许多现代[root.GetSpeciesNamePlural]能将血脉追溯到那些逃离旧帝国核心星系、来此过着更艰苦却不知为何不那么残酷生活的流放者、奴隶和幻灭的理想主义者，也就不足为奇了。\n\n我们早已做好归来后只见废墟与死城的准备，即便如此，眼前彻底的毁灭仍令人猝不及防。\n古老的残骸漂浮在伤痕累累的小行星周围，朽烂金属的空壳散落在每颗行星表面，没有一个世界亮着文明特有的光芒。\n\n那么……为什么我们的通讯频道里涌来了海啸般语无伦次的呼叫与广播？"
+elven_anorim_origin_events.204.a:0 "提高警惕！有些东西对不上……"
+elven_anorim_origin_events.204.b:0 "提高警惕！有些东西对不上……"
 
-elven_anorim_origin_events.205.name:0 "Shattered Glass: Tenebrous Void"
-elven_anorim_origin_events.205.desc:0 "It was nothing.\n\nQuite literally, we were shooting at sensor hallucinations; phantom contacts with no discernible source or verifiable substance...\n\nThe anomalies seem to have subsided of their own accord for now, and neither our computers, nor scientists, nor the experiences of our ancestors can offer any explanations as to what might caused those errors.\n\nThough we appear to be alone in §H[anorim_evergloom_cluster_02.GetName]§! after all, perhaps we should be less trusting of our perception going forward..."
-elven_anorim_origin_events.205.a:0 "Where we are going, we need more than eyes to see."
-elven_anorim_origin_events.205.b:0 "Where we are going, we need more than eyes to see."
+elven_anorim_origin_events.205.name:0 "破碎之镜：幽暗虚空"
+elven_anorim_origin_events.205.desc:0 "什么都没有。\n\n毫不夸张地说，我们是在朝传感器幻觉开火；那些幽灵信号既没有可辨认的来源，也没有可以核实的实体……\n\n异常目前似乎自行平息了，无论是我们的计算机、科学家，还是先祖的经验，都无法解释这些错误从何而来。\n\n尽管看来§H[anorim_evergloom_cluster_02.GetName]§!里终究只有我们自己，今后或许不该太过相信自己的感知……"
+elven_anorim_origin_events.205.a:0 "在我们要去的地方，光靠眼睛是不够的。"
+elven_anorim_origin_events.205.b:0 "在我们要去的地方，光靠眼睛是不够的。"
 
-elven_anorim_origin_events.206.name:0 "Shattered Glass: Distant Twinkle"
-elven_anorim_origin_events.206.desc:0 "In the ancestral memoirs, much is said about §H[anorim_evergloom_cluster_03.GetName]§!, but little is known. Most of the writers had themselves only heard of it in cautionary tales, superstitions and rumors.\n\nOne thing all accounts do agree on, however, is that it was a place sacred to the priesthood of the $eos_galtaereth_color$, and as [eos_evergloom_exploration_ship.GetName] is violently ripped out of subspace by the enormous star's unnaturally forceful gravity well, we are beginning to understand why...\n\n§R//LITTLE MOTHS CHASING PRETTY LIGHTS//§!\n\nWithin moments of arrival, not only the explorers, but all [root.GetSpeciesNamePlural] across the galaxy felt $eos_galtaereth_her_color$ vicious mockery reverberate through their very marrow...\n\nIf our intrusion had gone unnoticed up to this point, by the time the tides of Evergloom dragged us before $eos_galtaereth_her_color$ altar, the element of surprise had ceased to be on our side.\n\nAnd it seems that we have attracted the attention of something else as well..."
-elven_anorim_origin_events.206.a:0 "Battlestations!"
-elven_anorim_origin_events.206.b:0 "Battlestations!"
+elven_anorim_origin_events.206.name:0 "破碎之镜：遥远星闪"
+elven_anorim_origin_events.206.desc:0 "祖先的回忆录中对§H[anorim_evergloom_cluster_03.GetName]§!着墨甚多，可实际所知甚少。大多数作者自己也只是从警世故事、迷信和传言中听说过它。\n\n不过所有记述在一点上是一致的：那里是$eos_galtaereth_color$祭司团的圣地。当[eos_evergloom_exploration_ship.GetName]被这颗巨大恒星强得反常的引力井猛然拽出亚空间时，我们开始明白原因了……\n\n§R//追逐漂亮灯火的小飞蛾//§!\n\n抵达不过片刻，不仅是探索队员，银河各处的所有[root.GetSpeciesNamePlural]都感到$eos_galtaereth_her_color$恶毒的嘲弄在骨髓深处回荡……\n\n如果说此前我们的闯入尚未被察觉，那么当永暮之潮把我们拖到$eos_galtaereth_her_color$的祭坛前时，出其不意的优势便已不在我们这边了。\n\n而且我们似乎还引起了别的什么东西的注意……"
+elven_anorim_origin_events.206.a:0 "进入战斗岗位！"
+elven_anorim_origin_events.206.b:0 "进入战斗岗位！"
 
-elven_anorim_origin_events.207.name:0 "Shattered Glass: Faint Shimmer"
-elven_anorim_origin_events.207.desc:0 "Discerning the nature of the enigmatic creature we encountered in §H[anorim_evergloom_cluster_03.GetName]§! might explain our earlier navigational mishap.\nIf the old legends are true, this must have been a Starflayer; an entity that dwelt beneath §Y$eos_evergloom_ripples$§!, and was said to be anathema to souls and stars alike.\n\nAlthough solitary by nature, the people of §H$eos_evergloom_empire$§! believed that each one was a legion unto itself, and if allowed to gorge on psionic energies for long enough, it would eventually mature into its Elder form.\nThereupon, the abomination would become capable of... feats seemingly terrifying enough that the §H$eos_evergloom_ruler$§! might sanction the annihilation of an entire colony if she suspected one to be sustenance for a growing Starflayer.\n\nGiven that one of such abilities was demonstrated to us earlier - severing and reshaping the essential subspace currents that connect §H$eos_nebula_evergloom$§! - perhaps it is no wonder that the old empire considered these horrors to be existential threats."
-elven_anorim_origin_events.207.a:0 "We can only imagine the solitude of an unreachable star..."
-elven_anorim_origin_events.207.b:0 "We can only imagine the solitude of an unreachable star..."
+elven_anorim_origin_events.207.name:0 "破碎之镜：朦胧微光"
+elven_anorim_origin_events.207.desc:0 "弄清我们在§H[anorim_evergloom_cluster_03.GetName]§!遭遇的神秘生物的本质，或许能解释此前的导航事故。\n如果古老传说属实，那一定是一只剥星者：一种栖居在§Y$eos_evergloom_ripples$§!之下的存在，据说是灵魂与恒星共同的大敌。\n\n虽然它天性独居，§H$eos_evergloom_empire$§!的人民相信每一只本身便是一个军团，若任其长期饱食灵能，它终将成熟为长老形态。\n到那时，这头憎恶便能施展……可怕到足以让§H$eos_evergloom_ruler$§!在怀疑某个殖民地正在供养成长中的剥星者时，下令将整个殖民地抹除的能力。\n\n考虑到其中一项能力我们刚刚已经领教——切断并重塑连接§H$eos_nebula_evergloom$§!的关键亚空间涌流——旧帝国将这些恐怖之物视为生存威胁，或许并不奇怪。"
+elven_anorim_origin_events.207.a:0 "我们只能想象一颗无法抵达的恒星有多么孤寂……"
+elven_anorim_origin_events.207.b:0 "我们只能想象一颗无法抵达的恒星有多么孤寂……"
 
-elven_anorim_origin_events.208.name:0 "Shattered Glass: Dim Glint"
-elven_anorim_origin_events.208.desc:0 "The pall of terror fell heavy upon [eos_evergloom_exploration_ship.GetName] as it emerged from subspace upon the shores of §H[anorim_evergloom_cluster_04.GetName]§!.\n§H$eos_evergloom_empire_guard$§! - the Imperial Guard that once formed §H$eos_evergloom_empire$§!'s unbreakable wall - used to be garrisoned here; in great numbers guarding the sole path to the empire's core systems.\n\nAll that remains of §H$eos_evergloom_empire_guard$§! now seems to be but a grim collection of gravestones clad in cracked neutronium. They are drifting now towards us with the illusion of intent, yet displaying no signs of life aboard.\nBut we shall not be fooled this time. We must remember that §H$eos_nebula_evergloom$§! is merely a stage for the scornful puppet play $eos_galtaereth_she_color$ has put up to humiliate those who had once dreamt of ascending to divinity upon $eos_galtaereth_her_color$ casket.\n\nYet, though there may have been no love lost between those flawed people and the outcasts who would become [root.GetSpeciesNamePlural], on their behalf, it disgusts us still what is revealed beneath this thin veneer of justice and punishment. No matter how righteous $eos_galtaereth_alias_color$'s indignation may be, it is not a god's place to deny us, imperfect creatures of dreams and desire, our pride."
-elven_anorim_origin_events.208.a:0 "Let us give the fallen a dignified burial at last."
-elven_anorim_origin_events.208.b:0 "Let us give the fallen a dignified burial at last."
+elven_anorim_origin_events.208.name:0 "破碎之镜：黯淡闪光"
+elven_anorim_origin_events.208.desc:0 "当[eos_evergloom_exploration_ship.GetName]从亚空间浮现于§H[anorim_evergloom_cluster_04.GetName]§!的岸边时，恐怖的阴影沉沉压下。\n§H$eos_evergloom_empire_guard$§!——曾构成§H$eos_evergloom_empire$§!不破壁垒的帝国卫队——过去便驻扎于此，以重兵把守通往帝国核心星系的唯一道路。\n\n如今§H$eos_evergloom_empire_guard$§!所剩的，似乎只是一片裹着开裂中子素的阴森墓碑。它们正朝我们漂来，仿佛带有意图，舰上却没有任何生命迹象。\n但这一次我们不会受骗。我们必须牢记，§H$eos_nebula_evergloom$§!不过是$eos_galtaereth_she_color$搭起的舞台，上演着轻蔑的傀儡戏，以羞辱那些曾梦想踏着$eos_galtaereth_her_color$的灵柩登上神位的人。\n\n然而，尽管那些有缺陷的人与后来成为[root.GetSpeciesNamePlural]的流放者之间或许并无多少情谊，这层薄薄的正义与惩罚外衣之下暴露出的东西，仍令我们替他们感到作呕。无论$eos_galtaereth_alias_color$的愤慨多么正当，一位神明也无权剥夺我们——由梦想与欲望构成的不完美造物——的尊严。"
+elven_anorim_origin_events.208.a:0 "让逝者终于得到体面的安葬吧。"
+elven_anorim_origin_events.208.b:0 "让逝者终于得到体面的安葬吧。"
 
-elven_anorim_origin_events.209.name:0 "Shattered Glass: Fleeting Glow"
-elven_anorim_origin_events.209.desc:0 "In space, the creaking of metal and sizzling of plasma left in the wake of battle cannot be heard. But as we watch the puppets released from their strings crumple and fall apart in silence, within our hearts, we can hear even the void sing a gentle lullaby.\n\nThough the lives of those already devoured by the $eos_galtaereth_color$ cannot be returned, we would like to believe that at least in being remembered and avenged, their souls may yet find peace.\n\nAnd even if not, may it at least bring solace to the living, for we shall need all the clarity and resolve to face what still lies ahead."
-elven_anorim_origin_events.209.a:0 "Even gods should not court the fury of mortals scored."
-elven_anorim_origin_events.209.b:0 "Even gods should not court the fury of mortals scored."
+elven_anorim_origin_events.209.name:0 "破碎之镜：转瞬辉光"
+elven_anorim_origin_events.209.desc:0 "太空中听不见战斗过后金属的吱嘎与等离子的嘶响。但当我们看着断线的傀儡在寂静中瘫倒、散架，心中却能听到连虚空都在唱着温柔的摇篮曲。\n\n那些已被$eos_galtaereth_color$吞噬的生命无法归还，但我们愿意相信，至少因为被铭记、被复仇，他们的灵魂或许终能安宁。\n\n即便不能，愿这至少能慰藉生者，因为要面对前方的一切，我们需要全部的清醒与决心。"
+elven_anorim_origin_events.209.a:0 "即便是神明，也不该招惹遭受轻蔑的凡人之怒。"
+elven_anorim_origin_events.209.b:0 "即便是神明，也不该招惹遭受轻蔑的凡人之怒。"
 
-elven_anorim_origin_events.2010.name:0 "Shattered Glass: Evanescent Flash"
-elven_anorim_origin_events.2010.desc:0 "The concerns brought about by our encounter with the $eos_ship_design_evergloom_starflayer_elder$ were well-founded. Although we stand at the precipice of the old empire's core, we are detecting no more §Y$eos_evergloom_ripples$§! past this point. None of the dozen stars that used to surround §H$eos_evergloom_empire_alias$§!'s old capital can be reached; their lights twinkling lonesomely in the distance.\n\nBut although our prospects for finding a conventional path to the §Y$eos_evergloom_tear$§! appear grim, we should not forget the loving gift of our §GGoddess§!.\nThe §G$EOS_EVERGLEAM_WORMHOLE$§! allows us to travel through the collective memory of our people in defiance of time and distance.\nThe only obstacle is that... very few of our ancestors had ever seen with their own eyes the system stories describe as §H[anorim_evergloom_cluster_05.GetName]§!. Even amongst the few exceptions, none remembered it fondly and seemingly wished only to forget that oppressive cage enclasped with an iron grip by the eternal §H$eos_evergloom_ruler$§! and her merciless hierarchy.\n\nBut one possibility continues to keep hope alight! Following our battle with the decayed vessels of §H$eos_evergloom_empire_guard_alias$§!, we have been able to recover various mementos, data drives and black boxes from the wreckage. Of particular interest are the memories preserved aboard the flagship, §Y$eos_evergloom_empire_titan$§!. The unyielding resilience of that vessel has kept many records safe from the ravages of both war and time. Incorporating the Imperial Guardsmen's memories into our story may be the way to finally complete the recollection of our shared past, and write a much kinder ending for all of us."
-elven_anorim_origin_events.2010.a:0 "We are not here to forget, but to move beyond our past."
-elven_anorim_origin_events.2010.b:0 "We are not here to forget, but to move beyond our past."
+elven_anorim_origin_events.2010.name:0 "破碎之镜：消逝闪芒"
+elven_anorim_origin_events.2010.desc:0 "与$eos_ship_design_evergloom_starflayer_elder$遭遇所带来的担忧果然并非多虑。虽然我们已站在旧帝国核心的边缘，越过此处却再也探测不到任何§Y$eos_evergloom_ripples$§!。曾经环绕§H$eos_evergloom_empire_alias$§!旧都的十几颗恒星一个也无法抵达，它们的光芒在远方孤寂地闪烁。\n\n不过，尽管找到通往§Y$eos_evergloom_tear$§!的常规路径希望渺茫，我们不应忘记§G女神§!慈爱的礼物。\n§G$EOS_EVERGLEAM_WORMHOLE$§!让我们能够穿越族人的集体记忆，无视时间与距离。\n唯一的障碍是……祖先中极少有人亲眼见过传说里称为§H[anorim_evergloom_cluster_05.GetName]§!的星系。即便在这少数例外中，也无人对它怀有好感，似乎只想忘掉那座被永恒的§H$eos_evergloom_ruler$§!及其无情的等级制度铁腕紧锁的压抑牢笼。\n\n但还有一种可能让希望之火不熄！在与§H$eos_evergloom_empire_guard_alias$§!腐朽舰船交战之后，我们从残骸中回收了各种纪念物、数据盘和黑匣子。尤其值得关注的是保存在旗舰§Y$eos_evergloom_empire_titan$§!上的记忆。那艘巨舰不屈的坚韧让许多记录免遭战火与岁月的摧残。将帝国卫兵的记忆融入我们的故事，或许正是最终拼全共同过往、为我们所有人写下一个温柔得多的结局的办法。"
+elven_anorim_origin_events.2010.a:0 "我们来此不是为了遗忘，而是为了超越过去。"
+elven_anorim_origin_events.2010.b:0 "我们来此不是为了遗忘，而是为了超越过去。"
 
-elven_anorim_origin_events.2011.name:0 "Shattered Glass: Dazzling Flicker"
-elven_anorim_origin_events.2011.desc:0 "For countless millennia, our people worshipped $eos_galtaereth_alias_color$. It was through the power $eos_galtaereth_she_color$ granted that §H$eos_evergloom_empire$§! was able to subjugate the rest of §H$eos_nebula_evergloom$§! and thrive within this nightmarish realm.\n\nNone of $eos_galtaereth_her_color$ blessings, however, were gifts freely given. For every bit of power requested, one would have to pay a price far in excess of the boon's worth. Nonetheless, $eos_galtaereth_her_color$ terms had to be accepted, because those who failed to gain $eos_galtaereth_her_color$ favour would be left powerless. And those who were powerless would one day be sacrificed on $eos_galtaereth_her_color$ altar by the hand of someone else who sought power.\n\nUpon such foundations, the old empire was erected, and as those foundations crumbled, §H$eos_evergloom_empire_alias$§! would fall as well.\nAccording to §H$eos_evergloom_empire_guard$§!'s recollections, the spark that would light the flames of the fateful rebellion was when even the §H$eos_evergloom_ruler$§! herself, the most supreme of all, could no longer meet the $eos_galtaereth_color$'s increasingly unsustainable price.\n\nOn the day of the planned coup, all would go according to plan. $eos_galtaereth_alias_color$ was subdued by a great binding ritual, the Covenant was severed, and all was ready to banish $eos_galtaereth_her_color$ from this reality forever.\n\nOf course, this part of the story is familiar to us..."
-elven_anorim_origin_events.2011.a:0 "In the moment of triumph, victory alone was not enough."
-elven_anorim_origin_events.2011.b:0 "In the moment of triumph, victory alone was not enough."
+elven_anorim_origin_events.2011.name:0 "破碎之镜：炫目闪烁"
+elven_anorim_origin_events.2011.desc:0 "无数个千年里，我们的人民崇拜着$eos_galtaereth_alias_color$。正是凭借$eos_galtaereth_she_color$赐予的力量，§H$eos_evergloom_empire$§!才得以征服§H$eos_nebula_evergloom$§!的其余部分，在这梦魇般的领域中繁荣。\n\n然而$eos_galtaereth_her_color$的祝福没有一样是白给的。每索求一分力量，就得付出远超恩赐价值的代价。可$eos_galtaereth_her_color$的条件又不得不接受，因为得不到$eos_galtaereth_her_color$青睐的人将毫无力量。而无力者总有一天会被另一个追求力量的人亲手献祭在$eos_galtaereth_her_color$的祭坛上。\n\n旧帝国便建立在这样的根基之上；当根基崩塌，§H$eos_evergloom_empire_alias$§!也随之覆亡。\n根据§H$eos_evergloom_empire_guard$§!的回忆，点燃那场决定命运的叛乱的火星，是就连至高无上的§H$eos_evergloom_ruler$§!本人也再无法满足$eos_galtaereth_color$日益不可承受的要价。\n\n政变预定之日，一切按计划进行。$eos_galtaereth_alias_color$被宏大的束缚仪式制服，盟约被切断，只差将$eos_galtaereth_her_color$永远逐出这个现实。\n\n当然，故事的这一部分我们很熟悉……"
+elven_anorim_origin_events.2011.a:0 "胜利在望之时，仅仅胜利是不够的。"
+elven_anorim_origin_events.2011.b:0 "胜利在望之时，仅仅胜利是不够的。"
 
-elven_anorim_origin_events.2012.name:0 "Shattered Glass: Dazzling Flicker"
-elven_anorim_origin_events.2012.desc:0 "Still unable to abandon their Patron's teachings even as they readied to discard $eos_galtaereth_her_color$, the conspirators could not resist the lure of power over the guarantee of freedom...\n\nAnother Shroud entity manifested on the eve of the planned deicide. $eos_anoriel_her_color$ appeal to caution stayed their hand for a time, but ultimately would change very little.\nOnly a minor schism divided the conspiracy's ranks, between those who had taken $eos_anoriel_alias_color$'s warning to heart and wished to proceed with the original plan, and those who chose not to listen.\nThe latter were in the overwhelming majority, and thus the $eos_anoriel_color$'s followers became the new order's enemies.\n\nThe rest of those exiles' story is known to us - it is ours, after all.\n\nAs for the other perspective, the forces of §H$eos_evergloom_empire_guard$§! fought for survival with viciousness unmatched in all their long history; managing to hold the line against the tide of horrors that spilled out of $eos_galtaereth_her_color$ wound. But even as they made the eldritch flood pay in blood for every system it overran, wave after wave wore down and eventually broke §H$eos_evergloom_empire_guard_alias$§!. The remainder of the empire was consumed within mere days thereafter.\n\nThough they could not save themselves, inadvertently, their resistance bought just enough time for our ancestors to escape §H$eos_nebula_evergloom$§!."
-elven_anorim_origin_events.2012.a:0 "Serendipity's sense of irony is a bitter one."
-elven_anorim_origin_events.2012.b:0 "Serendipity's sense of irony is a bitter one"
+elven_anorim_origin_events.2012.name:0 "破碎之镜：炫目闪烁"
+elven_anorim_origin_events.2012.desc:0 "即便准备抛弃$eos_galtaereth_her_color$，密谋者仍无法舍弃其庇主的教诲，力量的诱惑终究胜过了对自由的保证……\n\n在预定弑神的前夜，另一个虚境存在显现了。$eos_anoriel_her_color$劝人谨慎的呼吁一度让他们停手，但最终几乎什么也没改变。\n密谋集团只发生了一场小小的分裂：一方将$eos_anoriel_alias_color$的警告铭记于心，希望按原计划行事；另一方则选择充耳不闻。\n后者占压倒多数，于是$eos_anoriel_color$的追随者成了新秩序的敌人。\n\n那些流亡者后来的故事我们都知道——毕竟那是我们自己的故事。\n\n至于另一方视角：§H$eos_evergloom_empire_guard$§!的军队以其漫长历史中前所未有的凶狠为生存而战，一度顶住了从$eos_galtaereth_her_color$伤口中涌出的恐怖潮水。然而即便他们让邪异洪流每吞没一个星系都付出血的代价，一波又一波的冲击仍不断消耗并最终击垮了§H$eos_evergloom_empire_guard_alias$§!。此后不过数日，帝国残余便被吞噬殆尽。\n\n他们救不了自己，但他们的抵抗无意间恰好为我们的祖先争得了逃离§H$eos_nebula_evergloom$§!的时间。"
+elven_anorim_origin_events.2012.a:0 "机缘的讽刺总是苦涩的。"
+elven_anorim_origin_events.2012.b:0 "机缘的讽刺总是苦涩的"
 
-elven_anorim_origin_events.301.name:0 "Shattered Glass: Lustrous Glare"
-elven_anorim_origin_events.301.desc:0 "With the full picture of §H$eos_evergloom_empire$§!'s last gasp complete upon the canvas of our memory, the path to §H[anorim_evergloom_cluster_05.GetName]§! lies open wide.\n\nAs we recall the Final Days, there is no telling what horrors we shall have to face. Even so, we have already confronted nightmares beyond imagining before, and come this far undeterred.\nAs the scions of a legacy once split in two and now reconciled in one shared dream, it falls to us to conclude this act with the only ending [root.GetName] can accept...\n\nFrom fall through flight, we have carried a tale of fragility too tragic to fizzle out. Having made fate our enemy with unfaltering faith, we shall finish this fairytale with a fight, and attain..."
-elven_anorim_origin_events.301.a:0 "...freedom at last."
-elven_anorim_origin_events.301.b:0 "...freedom at last."
+elven_anorim_origin_events.301.name:0 "破碎之镜：璀璨耀光"
+elven_anorim_origin_events.301.desc:0 "§H$eos_evergloom_empire$§!最后一息的全景已在记忆的画布上绘成，通往§H[anorim_evergloom_cluster_05.GetName]§!的道路豁然敞开。\n\n当我们追忆终末之日，无从知晓将要面对何种恐怖。即便如此，我们此前已直面过超乎想象的梦魇，并毫不气馁地走到了这里。\n作为一份曾经一分为二、如今在共同梦想中重归于好的遗产的后裔，该由我们以[root.GetName]唯一能接受的结局为这一幕收场……\n\n从坠落到出逃，我们背负着一个脆弱而悲伤、不忍就此熄灭的故事。我们以毫不动摇的信念与命运为敌，就该以战斗终结这个童话，赢得……"
+elven_anorim_origin_events.301.a:0 "……最终的自由。"
+elven_anorim_origin_events.301.b:0 "……最终的自由。"
 
-elven_anorim_origin_events.302.name:0 "Shattered Glass: Fluttering Sparkle"
-elven_anorim_origin_events.302.desc:0 "As soon as [eos_evergloom_exploration_ship.GetName] emerged from the event horizon of the dead star that once sustained a grand civilization's beating heart, $eos_galtaereth_she_color$ who shares its name extended $eos_galtaereth_her_color$ dark tendrils towards us; with hatred and disdain, more ravenously than ever before.\n\nUnmistakably, this system soaked in blood, divine and earhtly alike, is §H[anorim_evergloom_cluster_05.GetName]§!, and $eos_galtaereth_she_color$ has made it $eos_galtaereth_her_color$ lair.\nThough we have gotten used to the sight of ruins by now, the kind of devastation the $eos_galtaereth_color$ visited upon the old empire's motherland seems... different. The sense of intentionality is palatable, but it only resembles artistry on the surface at most; underneath is nothing more than an elaborate expression of hollow, ever insatiable, cruelty.\n\nThough stillness still pervades this lifeless space, $eos_galtaereth_her_color$ abyssal web stirs violently. It is only a matter of time until whatever we have awoken breaks through the paper-thin veil separating this place from the Shroud."
-elven_anorim_origin_events.302.a:0 "Squash whatever crawls out, and tear down that accursed web."
-elven_anorim_origin_events.302.b:0 "Squash whatever crawls out, and tear down that accursed web."
+elven_anorim_origin_events.302.name:0 "破碎之镜：翩跹流光"
+elven_anorim_origin_events.302.desc:0 "[eos_evergloom_exploration_ship.GetName]刚从那颗曾维系一个宏伟文明跳动心脏的死星视界中现身，与它同名的$eos_galtaereth_she_color$便朝我们伸出了黑暗的触须——带着憎恨与轻蔑，比以往任何时候都更加贪婪。\n\n毫无疑问，这个浸透神血与凡血的星系就是§H[anorim_evergloom_cluster_05.GetName]§!，$eos_galtaereth_she_color$已将它变为自己的巢穴。\n尽管我们如今已见惯废墟，$eos_galtaereth_color$降于旧帝国母星域的那种毁灭似乎……有所不同。其中的刻意清晰可感，却最多只在表面像是艺术；底下不过是空虚而永不餍足的残忍的精心表达。\n\n虽然这片死寂空间仍一片静默，$eos_galtaereth_her_color$的深渊之网却剧烈翻搅。被我们惊醒的东西冲破分隔此地与虚境的那层薄纱，只是时间问题。"
+elven_anorim_origin_events.302.a:0 "碾碎一切爬出来的东西，扯掉那张该死的网。"
+elven_anorim_origin_events.302.b:0 "碾碎一切爬出来的东西，扯掉那张该死的网。"
 
-elven_anorim_origin_events.303.name:0 "Shattered Glass: Shining Brilliance"
-elven_anorim_origin_events.303.desc:0 "The stillness returns, but not peace. $eos_galtaereth_her_color$ shadowy tendrils are reaching out to us with unprecedented voracity. And perhaps for the first time in memory... desperation?\nHowever, it is nothing more than a futile struggle to delay the inevitable.\n\n$eos_galtaereth_alias_color$ had overstayed $eos_galtaereth_her_color$ welcome in this universe long ago, and the time has come to revoke our hospitality. The ritual of banishing is merely a formality that we were born to observe; its exact process etched in the shared memory of our people right alongside the reflex to draw breath.\n\nOut of hunger for divine power, sins of the ancients became the invitation to a god's twisted banquet. As we now answer it for the last time, it is not to feast or be devoured, but only to spoil the meal."
-elven_anorim_origin_events.303.a:0 "Have your wretched fill. It will be your last."
-elven_anorim_origin_events.303.b:0 "Have your wretched fill. It will be your last."
+elven_anorim_origin_events.303.name:0 "破碎之镜：辉耀光芒"
+elven_anorim_origin_events.303.desc:0 "寂静回来了，和平却没有。$eos_galtaereth_her_color$的阴影触须以前所未有的贪婪伸向我们。或许还带着记忆中第一次出现的……绝望？\n然而这不过是拖延必然结局的徒劳挣扎。\n\n$eos_galtaereth_alias_color$在这个宇宙早就不受欢迎了，是时候收回我们的款待了。放逐仪式只是我们生来就要履行的形式，它的具体步骤铭刻在族人的共同记忆里，与呼吸的本能并列。\n\n出于对神力的饥渴，古人的罪孽成了一位神明扭曲盛宴的请柬。如今我们最后一次应邀，不为饕餮，也不为被吞食，只为搅了这顿饭。"
+elven_anorim_origin_events.303.a:0 "尽情享用你那可悲的一餐吧。这是最后一次了。"
+elven_anorim_origin_events.303.b:0 "尽情享用你那可悲的一餐吧。这是最后一次了。"
 
-elven_anorim_origin_events.304.name:0 "Shattered Glass: Scintillating Evergleam"
-elven_anorim_origin_events.304.desc:0 "Vengeance was never our goal, so the sight of a glutton raking claws across empty air evokes only pity.\nBut there is no greater joy than the relief that washed over [root.GetName] when $eos_galtaereth_her_color$ tendrils relaxed their grip on our souls and recoiled from the burning light of uncountable stars that would no longer allow themselves to be wrapped in shadowy threads.\n\nFor the first time since anyone alive was born, we understand what it means to be alive. To look towards tomorrow without having to glance over our shoulders. Old habits... might not die overnight. And perhaps it would be for the best to hold onto some of them after all; lest we allow overconfidence to repeat the mistakes of the past. But at least we shall never be prey again. Refusing to fight is not always a display of weakness, and we have shown today how we bite back when cornered.\n\nAs we close the final chapter of the far-too-long a story on this hopeful note, the memories we have made shall never against haunt us in nightmares. They will become the light that illuminates our path ahead and reminds us that no struggle is meaningless."
-elven_anorim_origin_events.304.a:0 "§GAs old nightmares burn, our dreams become transparent.§!"
-elven_anorim_origin_events.304.b:0 "§GAs old nightmares burn, our dreams become transparent.§!"
+elven_anorim_origin_events.304.name:0 "破碎之镜：绚烂永辉"
+elven_anorim_origin_events.304.desc:0 "复仇从来不是我们的目标，所以看到一个饕餮之徒在虚空中徒然抓挠，只让人心生怜悯。\n但当$eos_galtaereth_her_color$的触须松开对我们灵魂的紧攥，在再也不愿被阴影丝线缠裹的无数星辰灼光前缩回时，涌上[root.GetName]心头的解脱之喜无与伦比。\n\n自在世之人出生以来第一次，我们明白了活着意味着什么：可以望向明天，而不必时时回头张望。旧习惯……或许不会一夜之间消失。其中一些也许终究应当保留，免得过度自信让我们重蹈覆辙。但至少我们再也不会沦为猎物。拒绝战斗并不总是软弱的表现，今天我们已经展示了被逼入绝境时会如何反咬。\n\n当我们以这充满希望的音符为这个过于漫长的故事合上最后一章，所留下的记忆将永远不再化作噩梦纠缠我们。它们将成为照亮前路的光，提醒我们没有任何抗争是毫无意义的。"
+elven_anorim_origin_events.304.a:0 "§G当旧日梦魇燃尽，我们的梦境变得澄明。§!"
+elven_anorim_origin_events.304.b:0 "§G当旧日梦魇燃尽，我们的梦境变得澄明。§!"
 
 # Event Rewards
-eos_anorim_origin_ending_A_modifier:0 "Evergleam: Recollection"
-eos_anorim_origin_ending_A_modifier_desc:0 "Amidst the darkest night, an endless nightmare came to an end, and scintilating brilliance brought forth a new new day."
+eos_anorim_origin_ending_A_modifier:0 "永辉：追忆"
+eos_anorim_origin_ending_A_modifier_desc:0 "在最深沉的黑夜里，无尽的梦魇迎来终结，璀璨的光辉带来崭新的一天。"
 eos_anorim_origin_ending_A_modifier_tooltip:0 "$eos_anorim_origin_ending_A_summary_feature$"
 
-eos_anorim_origin_ending_A_summary_feature:0 "Fleet Action: §Y$eos_evergleam_shard_create$§!$TABBED_NEW_LINE$- $eos_evergleam_shard_create_desc$"
+eos_anorim_origin_ending_A_summary_feature:0 "舰队行动：§Y$eos_evergleam_shard_create$§!$TABBED_NEW_LINE$- $eos_evergleam_shard_create_desc$"
 
 # Event Actions
-eos_evergleam_shard_create: "Prismatic Recollection"
-eos_evergleam_shard_create_desc: "When a fleet commanded by any leader enters the orbit of a §H$pc_black_hole$§!, it will be added to the §Y$EOS_EVERGLEAM_WORMHOLE$ Network§!$TABBED_NEW_LINE$- Every §Y$EOS_EVERGLEAM_WORMHOLE$§! Shard improves the deposits of the §Y$EOS_EVERGLEAM_WORMHOLE$§! Nexus"
+eos_evergleam_shard_create: "绚丽追忆"
+eos_evergleam_shard_create_desc: "当由任意领袖指挥的舰队进入§H$pc_black_hole$§!轨道时，它将被加入§Y$EOS_EVERGLEAM_WORMHOLE$网络§!$TABBED_NEW_LINE$- 每个§Y$EOS_EVERGLEAM_WORMHOLE$§!碎片都会提升§Y$EOS_EVERGLEAM_WORMHOLE$§!枢纽的资源储量"
 
-eos_evergleam_shard_create_req_leader: "Fleet must have a Leader"
+eos_evergleam_shard_create_req_leader: "舰队必须有领袖"
 
 elven_anorim_origin_events.20100.name:0 "$eos_evergleam_shard_create$"
-elven_anorim_origin_events.20100.desc:0 "§Y[this.GetName]§! has formed a new §G$EOS_EVERGLEAM_WORMHOLE$§! in the §H[solar_system.GetName]§! system.\n\nThough the light of §H[from.GetName]§! is long gone, it shall forever shine in our memory."
-elven_anorim_origin_events.20100.a:0 "Let expanse contract, eon become instant."
+elven_anorim_origin_events.20100.desc:0 "§Y[this.GetName]§!在§H[solar_system.GetName]§!星系形成了一个新的§G$EOS_EVERGLEAM_WORMHOLE$§!。\n\n纵使§H[from.GetName]§!的光芒早已消逝，它仍将在我们的记忆中永远闪耀。"
+elven_anorim_origin_events.20100.a:0 "让广袤收缩，令万古化为一瞬。"
 
 # Event Systems
-eos_nebula_evergloom:0 "The Evergloom"
+eos_nebula_evergloom:0 "永暮"
 
 # Event Countries
-eos_evergloom_hostiles:0 "Nightmares"
-eos_evergloom_hostiles_name:0 "Evergloom Nightmares"
+eos_evergloom_hostiles:0 "梦魇"
+eos_evergloom_hostiles_name:0 "永暮梦魇"
 
 # Event Ambient Objects
-eos_evergloom_ripples:0 "Evergloom Ripples"
-eos_evergloom_ripples_desc:0 "$eos_nebula_evergloom$'s hyperlanes are mercurial, waxing and waning under the influence of the Shroud. Nobody knows what happens to vessels attempting to traverse subspace during turbulent tides."
+eos_evergloom_ripples:0 "永暮涟漪"
+eos_evergloom_ripples_desc:0 "$eos_nebula_evergloom$的超空间航道变幻无常，随虚境的影响而盈亏。没有人知道试图在汹涌潮汐中穿越亚空间的舰船会遭遇什么。"
 eos_evergloom_ripples_tooltip:0 "$eos_evergloom_ripples_desc$"
-eos_evergloom_tear:0 "Abyssal Tear"
-eos_evergloom_tear_desc:0 "The barrier between this universe and the Shroud was shattered here. Reflected in shards stained with divine blood is only impenetrable darkness that yearns to consume all light."
+eos_evergloom_tear:0 "深渊裂口"
+eos_evergloom_tear_desc:0 "此宇宙与虚境之间的屏障在这里被击碎。沾染神血的碎片中映出的，只有渴望吞噬一切光明的无法穿透的黑暗。"
 eos_evergloom_tear_tooltip:0 "$eos_evergloom_tear_desc$"
 
 # Event Ship Designs
-eos_ship_design_evergloom_ghost_large: "Banshee's Wail"
-eos_ship_design_evergloom_ghost_medium: "Spectre's Echo"
-eos_ship_design_evergloom_ghost_small: "Phantom's Whisper"
-eos_ship_design_evergloom_starflayer: "Starflayer"
-eos_ship_design_evergloom_starflayer_elder: "Elder Starflayer"
-eos_ship_design_evergloom_silkweaver: "Silkweaver"
+eos_ship_design_evergloom_ghost_large: "女妖哀号"
+eos_ship_design_evergloom_ghost_medium: "幽灵回响"
+eos_ship_design_evergloom_ghost_small: "魅影低语"
+eos_ship_design_evergloom_starflayer: "剥星者"
+eos_ship_design_evergloom_starflayer_elder: "长老剥星者"
+eos_ship_design_evergloom_silkweaver: "织丝者"
 eos_ship_design_evergloom_guard_titan: "$eos_evergloom_empire_titan$"
 eos_ship_design_evergloom_guard_battlecruiser: "$eos_evergloom_empire_battlecruiser$"
 eos_ship_design_evergloom_guard_escort: "$eos_evergloom_empire_escort$"
 
 # Event Fleets
 eos_evergloom_hostiles_fleet_unknown: "???"
-eos_evergloom_hostiles_fleet_ghosts: "Sensor Ghosts"
+eos_evergloom_hostiles_fleet_ghosts: "传感器幽影"
 eos_evergloom_hostiles_fleet_guard: "$eos_evergloom_empire_guard$"
 eos_evergloom_hostiles_fleet_starflayer: "$eos_ship_design_evergloom_starflayer$"
 eos_evergloom_hostiles_fleet_starflayer_elder: "$eos_ship_design_evergloom_starflayer_elder$"
 
 # Event Modifiers
-eos_evergloom_hostiles_mod_ghosts:0 "Nightmares"
-eos_evergloom_hostiles_mod_guard:0 "Nightmares"
-eos_evergloom_hostiles_mod_guard_titan:0 "Nightmares"
-eos_evergloom_hostiles_mod_starflayer:0 "Nightmares"
-eos_evergloom_hostiles_mod_starflayer_elder:0 "Nightmares"
-eos_evergloom_hostiles_mod_silkweaver:0 "Nightmares"
+eos_evergloom_hostiles_mod_ghosts:0 "梦魇"
+eos_evergloom_hostiles_mod_guard:0 "梦魇"
+eos_evergloom_hostiles_mod_guard_titan:0 "梦魇"
+eos_evergloom_hostiles_mod_starflayer:0 "梦魇"
+eos_evergloom_hostiles_mod_starflayer_elder:0 "梦魇"
+eos_evergloom_hostiles_mod_silkweaver:0 "梦魇"
 
 # Event Ship Components
-EOS_WEAPON_EVERGLOOM_GHOST_S_01:0 "Distraction"
-EOS_WEAPON_EVERGLOOM_GHOST_M_01:0 "Hesitation"
-EOS_WEAPON_EVERGLOOM_GHOST_L_01:0 "Confusion"
-EOS_WEAPON_EVERGLOOM_GHOST_PD_01:0 "Paranoia"
+EOS_WEAPON_EVERGLOOM_GHOST_S_01:0 "分神"
+EOS_WEAPON_EVERGLOOM_GHOST_M_01:0 "迟疑"
+EOS_WEAPON_EVERGLOOM_GHOST_L_01:0 "混乱"
+EOS_WEAPON_EVERGLOOM_GHOST_PD_01:0 "偏执"
 
 
 # Error Messages
-elven_anorim_origin_events.0001.name:0 "§RUNIQUE ORIGIN ERROR!§!"
-elven_anorim_origin_events.0001.desc:0 "The §Y$origin_drow_prismatic_refuge$§! Origin could not be set up correctly for this player!\n\nReason: §RGlobal Event Target Mismatch§!\nDetails: §H[capital.solar_system.GetName]§! is NOT same value as §H[anorim_star.GetName]§!\nOR: §H[anorim_star.GetName]§! does NOT exist\n\n§RPlease Note:§! This Origin can only support one player. Duplicate players will not be able to interact with its mechanics.\nPlease start a New Game and make sure that only one Empire with the §Y$origin_drow_prismatic_refuge$§! Origin is allowed to spawn.\nIf the issue persists, please check for Stellaris version mismatch and mod conflicts before reporting it."
-elven_anorim_origin_events.0001.a:0 "Oops!"
+elven_anorim_origin_events.0001.name:0 "§R独特起源错误！§!"
+elven_anorim_origin_events.0001.desc:0 "无法为该玩家正确设置§Y$origin_drow_prismatic_refuge$§!起源！\n\n原因：§R全局事件目标不匹配§!\n详情：§H[capital.solar_system.GetName]§!与§H[anorim_star.GetName]§!的值不同\n或：§H[anorim_star.GetName]§!不存在\n\n§R请注意：§!该起源仅支持一名玩家。重复的玩家将无法与其机制互动。\n请开始新游戏，并确保只允许生成一个拥有§Y$origin_drow_prismatic_refuge$§!起源的帝国。\n如果问题依然存在，请在反馈前检查群星版本是否匹配以及是否存在模组冲突。"
+elven_anorim_origin_events.0001.a:0 "哎呀！"
 
 ####################################
 # Situations
 ####################################
 
 # Evergloom: Dark Tithe
-eos_anorim_situation_galtaereth:0 "Evergloom: Dark Tithe"
-eos_anorim_situation_galtaereth_desc:0 "As long as $eos_galtaereth_alias_color$'s web stretches across this reality, our souls remain $eos_galtaereth_her_color$ prey.\n\nThe prismatic light of §G[target.GetName]§! offers the only shelter from oblivion."
+eos_anorim_situation_galtaereth:0 "永暮：黑暗什一税"
+eos_anorim_situation_galtaereth_desc:0 "只要$eos_galtaereth_alias_color$的蛛网仍横跨此现实，我们的灵魂就仍是$eos_galtaereth_her_color$的猎物。\n\n§G[target.GetName]§!的绚丽光芒是逃离湮灭的唯一庇护。"
 eos_anorim_situation_galtaereth_type:0 "$eos_anorim_situation_galtaereth$"
 
-eos_anorim_situation_galtaereth_outcome:0 "Colonies outside the §H[target.solar_system.GetName]§! system will lose up to §R20%§! of £pop£ pops cursed with §R$trait_drow_anorim_curse$§!."
+eos_anorim_situation_galtaereth_outcome:0 "§H[target.solar_system.GetName]§!星系以外的殖民地最多会损失§R20%§!的被§R$trait_drow_anorim_curse$§!诅咒的£pop£人口。"
 
-eos_anorim_situation_galtaereth_monthly_change_tooltip:0 "£pop£ Pops cursed with §R$trait_drow_anorim_curse$§! increase Monthly Progress."
+eos_anorim_situation_galtaereth_monthly_change_tooltip:0 "被§R$trait_drow_anorim_curse$§!诅咒的£pop£人口会增加每月进度。"
 
-eos_anorim_situation_galtaereth_progress_pops:0 "Pops with Trait: §R$trait_drow_anorim_curse$§!"
-eos_anorim_situation_galtaereth_progress_story:0 "Defying §RFate§!"
+eos_anorim_situation_galtaereth_progress_pops:0 "拥有特质§R$trait_drow_anorim_curse$§!的人口"
+eos_anorim_situation_galtaereth_progress_story:0 "违抗§R命运§!"
 
-eos_anorim_situation_galtaereth_stage_1: "Haunting"
-eos_anorim_situation_galtaereth_stage_2: "Encroaching"
-eos_anorim_situation_galtaereth_stage_3: "Overwhelming"
+eos_anorim_situation_galtaereth_stage_1: "萦绕"
+eos_anorim_situation_galtaereth_stage_2: "侵袭"
+eos_anorim_situation_galtaereth_stage_3: "压倒"
 
-MESSAGE_EOS_ANORIM_GALTAERETH_FOUND_TITLE:0 "§RFOUND YOU!§!"
-EOS_ANORIM_GALTAERETH_FOUND_DESC:0 "$PLANET|H$ was caught in $eos_galtaereth_alias_color$'s Web"
-MESSAGE_EOS_ANORIM_GALTAERETH_DEFEATED_TITLE:0 "§RAHAHAHAHAHA!§!"
-EOS_ANORIM_GALTAERETH_DEFEATED_DESC:0 "$PLANET|H$ was ravaged in its struggle to escape $eos_nebula_evergloom$"
-MESSAGE_EOS_ANORIM_GALTAERETH_EVADED_TITLE:0 "§RWHERE ARE YOU?§!"
-EOS_ANORIM_GALTAERETH_EVADED_DESC:0 "$PLANET|H$ slipped through $eos_galtaereth_alias_color$'s Web"
+MESSAGE_EOS_ANORIM_GALTAERETH_FOUND_TITLE:0 "§R找到你了！§!"
+EOS_ANORIM_GALTAERETH_FOUND_DESC:0 "$PLANET|H$被$eos_galtaereth_alias_color$的蛛网缠住了"
+MESSAGE_EOS_ANORIM_GALTAERETH_DEFEATED_TITLE:0 "§R啊哈哈哈哈哈！§!"
+EOS_ANORIM_GALTAERETH_DEFEATED_DESC:0 "$PLANET|H$在挣脱$eos_nebula_evergloom$时遭到蹂躏"
+MESSAGE_EOS_ANORIM_GALTAERETH_EVADED_TITLE:0 "§R你在哪里？§!"
+EOS_ANORIM_GALTAERETH_EVADED_DESC:0 "$PLANET|H$从$eos_galtaereth_alias_color$的蛛网中溜走了"
 
 #######################
 ### PLANET FEATURES ###
 #######################
 
-d_drow_planetary_cheel_krezust:0 "Che'el K'rezust"
-d_drow_planetary_cheel_krezust_desc:0 "The ancient site where the ark ship carrying our people to safety first landed and the our first city. Having been constantly expanded over the eons it is now a sprawling mega-city and is considered to be the capital of both the planet and of our culture.\n§GWill be converted when terraforming into an Ecumenopolis!§!"
+d_drow_planetary_cheel_krezust:0 "切埃尔·克雷祖斯特"
+d_drow_planetary_cheel_krezust_desc:0 "载着我们人民逃出生天的方舟最初降落之地，也是我们的第一座城市。历经万古不断扩建，如今已是一座绵延的巨型都市，被视为这颗星球与我们文化的首都。\n§G改造为理想城时将被转换！§!"
 
-d_elven_anorim_anoriel:0 "Prism of Recollection"
-d_elven_anorim_anoriel_desc:0 "§RSENSATION§!§GEMOTION§!§BMEMORY§!\n\n§gEVERY§!§vALL§!§WONE§!"
+d_elven_anorim_anoriel:0 "追忆棱镜"
+d_elven_anorim_anoriel_desc:0 "§R感觉§!§G情感§!§B记忆§!\n\n§g每个§!§v全部§!§W一体§!"
 
-d_elven_anorim_galtaereth:0 "Mirror of Emptiness"
-d_elven_anorim_galtaereth_desc:0 "§PHUNGER§!§rOBSESSION§!§MOBLIVION§!\n\n§gEVERY§!§vALL§!§WONE§!"
+d_elven_anorim_galtaereth:0 "虚无之镜"
+d_elven_anorim_galtaereth_desc:0 "§P饥渴§!§r执念§!§M湮灭§!\n\n§g每个§!§v全部§!§W一体§!"
 
 # Modifiers
-eos_evergleam_shard:0 "Shard of Remembrance"
-eos_evergleam_shard_desc:0 "One night, I burned all my memories, and my dreams became transparent."
+eos_evergleam_shard:0 "忆念碎片"
+eos_evergleam_shard_desc:0 "某夜，我焚尽了所有记忆，梦境从此澄明。"
 
 ################
 ### BYPASSES ###
 ################
 
-EOS_EVERGLEAM_WORMHOLE: "Evergleam Prism"
+EOS_EVERGLEAM_WORMHOLE: "永辉棱镜"
 EOS_EVERGLEAM_WORMHOLE_GALACTIC: "$EOS_EVERGLEAM_WORMHOLE$"
-EOS_EVERGLEAM_WORMHOLE_DESC: "This system contains a §Y$EOS_EVERGLEAM_WORMHOLE$§!"
-EOS_EVERGLEAM_WORMHOLE_DESC_UNEXPLORED: "This system contains an §Runexplored§! §Y$EOS_EVERGLEAM_WORMHOLE$§!"
-EOS_EVERGLEAM_WORMHOLE_ACCESS_DENIED: "$TRIGGER_FAIL$§RSome outside force is preventing our entrance.§!"
+EOS_EVERGLEAM_WORMHOLE_DESC: "该星系有一个§Y$EOS_EVERGLEAM_WORMHOLE$§!"
+EOS_EVERGLEAM_WORMHOLE_DESC_UNEXPLORED: "该星系有一个§R未探索的§!§Y$EOS_EVERGLEAM_WORMHOLE$§!"
+EOS_EVERGLEAM_WORMHOLE_ACCESS_DENIED: "$TRIGGER_FAIL$§R某种外力正在阻止我们进入。§!"
 BYPASS_EOS_EVERGLEAM_WORMHOLE: "$EOS_EVERGLEAM_WORMHOLE$"
-BYPASS_NAME_EOS_EVERGLEAM_WORMHOLE: "$SYSTEM$ Shard"
-BYPASS_DESC_UNKNOWN_EOS_EVERGLEAM_WORMHOLE: "We have never seen this type of formation before"
+BYPASS_NAME_EOS_EVERGLEAM_WORMHOLE: "$SYSTEM$碎片"
+BYPASS_DESC_UNKNOWN_EOS_EVERGLEAM_WORMHOLE: "我们从未见过此类构造"
 ENTRY_BYPASS_EOS_EVERGLEAM_WORMHOLE: "$BYPASS_TYPE$"
 EXIT_BYPASS_EOS_EVERGLEAM_WORMHOLE: "$BYPASS_TYPE$"
